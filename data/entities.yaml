@@ -95,9 +95,7 @@
     path: /factions/marikov-family
     link: true
     first_seen: '2024-10-17'
-    review: true
-    note: "spelling variants proposed as aliases; discovery was unsure about this one; proposed aliases: Marikov, Marikov
-      clan; triage: merged markov-family (Markov family); different names joined: Markovia's spy network"
+    review: false
   - id: molikov-clan
     type: faction
     name: Molikov Clan
@@ -119,8 +117,7 @@
     path: /factions/mountain-folk
     link: true
     first_seen: '2024-06-20'
-    review: true
-    note: 'spelling variants proposed as aliases; different names joined: Kavani'
+    review: false
   - id: night-parade
     type: faction
     name: Night Parade
@@ -128,8 +125,7 @@
     path: /factions/night-parade
     link: true
     first_seen: '2024-06-20'
-    review: true
-    note: 'spelling variants proposed as aliases; proposed aliases: Nightmare Court; different names joined: Nightmare Court'
+    review: false
   - id: order-of-the-silver-dragon
     type: faction
     name: Order of the Silver Dragon
@@ -145,8 +141,7 @@
     path: /factions/practicals
     link: true
     first_seen: '2025-06-12'
-    review: true
-    note: discovery was unsure about this one
+    review: false
   - id: quill-of-truth
     type: faction
     name: Quill of Truth
@@ -168,21 +163,13 @@
     link: true
     first_seen: backstories
     review: false
-  - id: the-yangonators
-    type: faction
-    name: The Yangonators
-    path: /factions/the-yangonators
-    link: true
-    first_seen: '2023-10-11'
-    review: false
   - id: underhill
     type: faction
     name: Underhill
     path: /factions/underhill
     link: true
     first_seen: '2025-05-22'
-    review: true
-    note: discovery was unsure about this one
+    review: false
   - id: vistani
     type: faction
     name: Vistani
@@ -215,27 +202,15 @@
     path: /factions/watcher-family
     link: true
     first_seen: early-1-a-fork-in-the-road
-    review: true
-    note: 'spelling variants proposed as aliases; proposed aliases: Red Cloaks, Watcher Boys; different names joined: Red
-      Cloaks'
+    review: false
   - id: yangonators
     type: faction
     name: Yangonators
-    aliases: [Yangos, Yeenganators, Yango's]
+    aliases: [Yangos, Yeenganators, Yango's, Yangonistas, The Yangonators]
     path: /factions/yangonators
     link: true
     first_seen: '2024-05-28'
-    review: true
-    note: "spelling variants proposed as aliases; proposed aliases: Avatars, Yango's, yangon; triage: dropped generic aliases
-      Avatars, yangon; different names joined: Yangos, Yango's"
-  - id: yangonistas
-    type: faction
-    name: Yangonistas
-    path: /factions/yangonistas
-    link: true
-    first_seen: '2025-05-22'
-    review: true
-    note: discovery was unsure about this one
+    review: false
   - id: 1417-red-dragon-crush
     type: item
     name: 1417 Red Dragon crush
@@ -258,8 +233,8 @@
     path: /items/amulet-of-blinding-light
     link: true
     first_seen: '2024-03-28'
-    review: true
-    note: discovery was unsure about this one
+    review: false
+    ignore: true
   - id: ancient-fey-artifact
     type: item
     name: Ancient fey artifact
@@ -267,8 +242,8 @@
     path: /items/ancient-fey-artifact
     link: true
     first_seen: '2024-09-24'
-    review: true
-    note: 'spelling variants proposed as aliases; discovery was unsure about this one; triage: dropped generic aliases wand'
+    review: false
+    ignore: true
   - id: ashes-of-argynvolst
     type: item
     name: Ashes of Argynvolst
@@ -297,8 +272,7 @@
     path: /items/blood-spear
     link: true
     first_seen: '2025-02-13'
-    review: true
-    note: spelling variants proposed as aliases; discovery was unsure about this one
+    review: false
   - id: bones-of-st-markovia
     type: item
     name: Bones of St. Markovia
@@ -339,12 +313,11 @@
   - id: gallowswind-lift-assembly
     type: item
     name: Gallowswind Lift Assembly
-    aliases: [JET PACK]
+    aliases: [JET PACK, jet pack]
     path: /items/gallowswind-lift-assembly
     link: true
     first_seen: '2026-02-22'
-    review: true
-    note: 'spelling variants proposed as aliases; triage: dropped generic aliases jet pack; different names joined: JET PACK'
+    review: false
   - id: gator-armor
     type: item
     name: Gator Armor
@@ -378,17 +351,8 @@
     link: true
     first_seen: '2024-06-20'
     review: false
-    note: 'triage: dropped generic aliases gem, gemstones; triage: accepted spelling variants'
-  - id: holy-symbol-of-ravenkind
-    type: item
-    name: Holy Symbol of Ravenkind
-    aliases: [Paul's amulet]
-    path: /items/holy-symbol-of-ravenkind
-    link: true
-    first_seen: '2025-02-13'
-    review: true
-    note: "spelling variants proposed as aliases; similar name: symbol-of-ravenkind; triage: dropped generic aliases medallion;
-      different names joined: Paul's amulet"
+    note: the log never uses this name
+    ignore: true
   - id: ioun-stone
     type: item
     name: Ioun Stone
@@ -421,9 +385,7 @@
     path: /items/locket
     link: true
     first_seen: early-2-the-orphanage
-    review: true
-    note: "spelling variants proposed as aliases; proposed aliases: Felix's locket, Felix's pendant; proposed aliases: the
-      locket; triage: dropped generic aliases the locket; different names joined: Felix's pendant"
+    review: false
   - id: madness
     type: item
     name: Madness
@@ -495,16 +457,6 @@
     link: true
     first_seen: '2023-07-13'
     review: false
-  - id: pewter-vessel
-    type: item
-    name: Pewter vessel
-    aliases: [copper vessel]
-    path: /items/pewter-vessel
-    link: true
-    first_seen: '2026-09-10'
-    review: true
-    note: 'spelling variants proposed as aliases; discovery was unsure about this one; triage: dropped generic aliases copper
-      pot'
   - id: pipes-of-haunting
     type: item
     name: Pipes of Haunting
@@ -535,6 +487,8 @@
     link: true
     first_seen: early-1-a-fork-in-the-road
     review: false
+    note: the log never uses this name
+    ignore: true
   - id: scroll-of-ancient-aid
     type: item
     name: Scroll of Ancient Aid
@@ -549,24 +503,13 @@
     link: true
     first_seen: '2025-03-20'
     review: false
-  - id: sigil-of-ravenkind
-    type: item
-    name: Sigil of Ravenkind
-    aliases: [Hold Vampires amulet]
-    path: /items/sigil-of-ravenkind
-    link: true
-    first_seen: '2024-09-03'
-    review: true
-    note: 'spelling variants proposed as aliases; discovery was unsure about this one; different names joined: Hold Vampires
-      amulet'
   - id: spear-of-the-huntress
     type: item
     name: Spear of the Huntress
     path: /items/spear-of-the-huntress
     link: true
     first_seen: '2024-10-17'
-    review: true
-    note: discovery was unsure about this one
+    review: false
   - id: stone-of-good-luck
     type: item
     name: Stone of Good Luck
@@ -617,17 +560,15 @@
     path: /items/sunsword
     link: true
     first_seen: '2022-11-06'
-    review: true
-    note: 'spelling variants proposed as aliases; proposed aliases: Sun Sword, Sword of Light; triage: dropped generic aliases
-      sword of sunlight; different names joined: Sword of Light'
+    review: false
   - id: symbol-of-ravenkind
     type: item
     name: Symbol of Ravenkind
     path: /items/symbol-of-ravenkind
     link: true
     first_seen: '2025-08-21'
-    review: true
-    note: 'similar name: holy-symbol-of-ravenkind'
+    review: false
+    aliases: [Holy Symbol of Ravenkind, Paul's amulet, Sigil of Ravenkind, Hold Vampires amulet]
   - id: the-ancestry-tome
     type: item
     name: The Ancestry Tome
@@ -671,16 +612,8 @@
     path: /items/urn-of-argynvost
     link: true
     first_seen: '2025-07-31'
-    review: true
-    note: 'similar name: urn-of-argynvostholt'
-  - id: urn-of-argynvostholt
-    type: item
-    name: Urn of Argynvostholt
-    path: /items/urn-of-argynvostholt
-    link: true
-    first_seen: '2024-09-24'
-    review: true
-    note: 'similar name: urn-of-argynvost'
+    review: false
+    aliases: [Urn of Argynvostholt]
   - id: void-seal
     type: item
     name: Void Seal
@@ -711,6 +644,8 @@
     link: true
     first_seen: '2025-11-20'
     review: false
+    note: the log never uses this name
+    ignore: true
   - id: abbey
     type: location
     name: Abbey
@@ -744,8 +679,8 @@
     path: /locations/araska
     link: true
     first_seen: '2024-06-20'
-    review: true
-    note: discovery was unsure about this one
+    review: false
+    ignore: true
   - id: arastock-stockyards
     type: location
     name: Arastock Stockyards
@@ -756,15 +691,12 @@
   - id: argynvostholt
     type: location
     name: Argynvostholt
-    aliases: [Argenvoltzholt, Argenvostholt, Argynvolst, Argynvolstholt, Argyvolstholt, Castle Argynvostholt, Argenvoltz,
-      Argynvoltz, Argynvolst's skull, Argynvost, Lord Argynvolst, Argynvolsholt, the Hold]
+    aliases: [Argenvoltzholt, Argenvostholt, Argynvolstholt, Argyvolstholt, Castle Argynvostholt, Argynvolsholt, the 
+          Hold]
     path: /locations/argynvostholt
     link: true
     first_seen: early-3-bones-of-st-markovia
-    review: true
-    note: "spelling variants proposed as aliases; proposed aliases: Argenvoltz, Argynvoltz; proposed aliases: Argynvolst's
-      skull, Argynvost, Lord Argynvolst; proposed aliases: Argynvolsholt, the Hold; different names joined: Argenvoltz, Argynvolst's
-      skull, Lord Argynvolst, the Hold"
+    review: false
   - id: baba-lysagas-hut
     type: location
     name: Baba Lysaga's hut
@@ -790,15 +722,16 @@
     link: true
     first_seen: early-3-bones-of-st-markovia
     review: false
+    note: the log never uses this name
+    ignore: true
   - id: barovia
     type: location
     name: Barovia
-    aliases: [Berovia, Delmor, village of Barovia]
+    aliases: [Berovia, village of Barovia]
     path: /locations/barovia
     link: true
     first_seen: '2022-11-06'
-    review: true
-    note: 'spelling variants proposed as aliases; different names joined: Delmor'
+    review: false
   - id: blinskys-toy-shoppe
     type: location
     name: Blinsky's Toy Shoppe
@@ -831,8 +764,7 @@
     path: /locations/blue-water-inn
     link: true
     first_seen: early-1-a-fork-in-the-road
-    review: true
-    note: spelling variants proposed as aliases; discovery was unsure about this one
+    review: false
   - id: bone-mill
     type: location
     name: Bone Mill
@@ -847,6 +779,8 @@
     link: true
     first_seen: '2024-06-20'
     review: false
+    note: the log never uses this name
+    ignore: true
   - id: casimeres-dusk-elf-camp
     type: location
     name: Casimere's dusk elf camp
@@ -893,6 +827,8 @@
     link: true
     first_seen: '2026-03-15'
     review: false
+    note: the log never uses this name
+    ignore: true
   - id: daggerford
     type: location
     name: Daggerford
@@ -930,8 +866,7 @@
     path: /locations/fanes
     link: true
     first_seen: '2026-10-06'
-    review: true
-    note: 'spelling variants proposed as aliases; discovery was unsure about this one; triage: dropped generic aliases fane'
+    review: false
   - id: forest-fane
     type: location
     name: Forest Fane
@@ -967,12 +902,11 @@
   - id: hall-of-questions
     type: location
     name: Hall of Questions
-    aliases: [House of Questions, Reclamation Center, Reformation Center]
+    aliases: [House of Questions]
     path: /locations/hall-of-questions
     link: true
     first_seen: '2024-11-26'
-    review: true
-    note: 'spelling variants proposed as aliases; different names joined: Reclamation Center, Reformation Center'
+    review: false
   - id: jenny-greenteeths-hut
     type: location
     name: Jenny Greenteeth's hut
@@ -988,7 +922,8 @@
     link: true
     first_seen: '2026-09-10'
     review: false
-    note: 'triage: dropped generic aliases the study; triage: accepted spelling variants'
+    note: the log never uses this name
+    ignore: true
   - id: krezk
     type: location
     name: Krezk
@@ -996,8 +931,7 @@
     path: /locations/krezk
     link: true
     first_seen: early-1-a-fork-in-the-road
-    review: true
-    note: 'spelling variants proposed as aliases; different names joined: Creshick, Kresck, Kreshick'
+    review: false
   - id: lake-baratok
     type: location
     name: Lake Baratok
@@ -1022,8 +956,8 @@
     path: /locations/marikovs-inn
     link: true
     first_seen: '2025-04-17'
-    review: true
-    note: discovery was unsure about this one
+    review: false
+    ignore: true
   - id: mount-baratok
     type: location
     name: Mount Baratok
@@ -1031,8 +965,7 @@
     path: /locations/mount-baratok
     link: true
     first_seen: '2025-04-17'
-    review: true
-    note: spelling variants proposed as aliases; discovery was unsure about this one
+    review: false
   - id: mount-ghakis
     type: location
     name: Mount Ghakis
@@ -1063,6 +996,8 @@
     link: true
     first_seen: '2026-02-05'
     review: false
+    note: the log never uses this name
+    ignore: true
   - id: orphanage
     type: location
     name: Orphanage
@@ -1148,12 +1083,11 @@
   - id: spring-of-the-white-sun
     type: location
     name: Spring of the White Sun
-    aliases: [Pool of Light, SotWS]
+    aliases: [SotWS]
     path: /locations/spring-of-the-white-sun
     link: true
     first_seen: '2024-01-10'
-    review: true
-    note: 'spelling variants proposed as aliases; different names joined: Pool of Light'
+    review: false
   - id: st-androls-church
     type: location
     name: St. Androl's Church
@@ -1209,8 +1143,7 @@
     path: /locations/vallaki
     link: true
     first_seen: '2022-11-06'
-    review: true
-    note: 'spelling variants proposed as aliases; proposed aliases: Valikai; different names joined: Valikai'
+    review: false
   - id: vistani-camp
     type: location
     name: Vistani camp
@@ -1308,21 +1241,19 @@
     first_seen: '2024-01-10'
     review: false
   - id: arabel
-    type: npc
+    type: location
     name: Arabel
-    path: /npcs/arabel
+    path: /locations/arabel
     link: true
     first_seen: backstories
-    review: true
-    note: 'type unclear: location, npc; similar name: arabelle'
+    review: false
   - id: arabelle
     type: npc
     name: Arabelle
     path: /npcs/arabelle
     link: true
     first_seen: '2022-11-06'
-    review: true
-    note: 'discovery was unsure about this one; similar name: arabel'
+    review: false
   - id: arahja
     type: npc
     name: Arahja
@@ -1343,8 +1274,7 @@
     path: /npcs/arokakra
     link: true
     first_seen: '2026-09-10'
-    review: true
-    note: discovery was unsure about this one
+    review: false
   - id: arthund-borwin
     type: npc
     name: Arthund Borwin
@@ -1370,14 +1300,12 @@
     review: false
   - id: baba-lysaga
     type: npc
-    name: Baba-Lysaga
-    aliases: [Lysaga, Baba Lysaga, Madame Lysaga]
+    name: Baba Lysaga
+    aliases: [Lysaga, Madame Lysaga, Baba-Lysaga]
     path: /npcs/baba-lysaga
     link: true
     first_seen: '2023-11-07'
-    review: true
-    note: 'spelling variants proposed as aliases; proposed aliases: Baba, Baba Lysaga, Madame Lysaga; similar name: baba-ysaga;
-      triage: dropped generic aliases the witch of Berez, Baba; different names joined: Madame Lysaga'
+    review: false
   - id: baba-ysaga
     type: npc
     name: Baba Ysaga
@@ -1385,17 +1313,15 @@
     path: /npcs/baba-ysaga
     link: true
     first_seen: '2024-06-20'
-    review: true
-    note: 'spelling variants proposed as aliases; similar name: baba-lysaga; different names joined: THE HAG'
+    review: false
   - id: bahamut
     type: npc
     name: Bahamut
-    aliases: [Io]
+    aliases: []
     path: /npcs/bahamut
     link: true
     first_seen: '2025-10-23'
-    review: true
-    note: 'spelling variants proposed as aliases; different names joined: Io'
+    review: false
   - id: bahuul
     type: npc
     name: Bahuul
@@ -1417,15 +1343,6 @@
     link: true
     first_seen: backstories
     review: false
-  - id: baron-dimitri
-    type: npc
-    name: Baron Dimitri
-    aliases: [Baron Dmitri, Baron Krezkov, Dimitri, Dmitri, Dmitri Marikov]
-    path: /npcs/baron-dimitri
-    link: true
-    first_seen: '2023-11-07'
-    review: true
-    note: 'spelling variants proposed as aliases; proposed aliases: Dmitri Marikov; different names joined: Baron Krezkov'
   - id: barry-juce
     type: npc
     name: Barry Juce
@@ -1447,8 +1364,7 @@
     path: /npcs/blinsky
     link: true
     first_seen: '2022-11-06'
-    review: true
-    note: spelling variants proposed as aliases; discovery was unsure about this one
+    review: false
   - id: bobal
     type: npc
     name: Bobal
@@ -1512,9 +1428,7 @@
     path: /npcs/burgermeister
     link: true
     first_seen: early-3-bones-of-st-markovia
-    review: true
-    note: 'spelling variants proposed as aliases; triage: dropped generic aliases Meister; different names joined: Berdermaster,
-      Berg-man'
+    review: false
   - id: camina
     type: npc
     name: Camina
@@ -1536,8 +1450,7 @@
     path: /npcs/casimere
     link: true
     first_seen: early-3-bones-of-st-markovia
-    review: true
-    note: 'spelling variants proposed as aliases; type unclear: npc, pc; different names joined: Cas, Casamir'
+    review: false
   - id: cedric
     type: npc
     name: Cedric
@@ -1617,12 +1530,11 @@
   - id: dahd
     type: npc
     name: Dahd
-    aliases: [Daug, Doug]
+    aliases: []
     path: /npcs/dahd
     link: true
     first_seen: '2024-06-20'
-    review: true
-    note: 'spelling variants proposed as aliases; different names joined: Daug, Doug'
+    review: false
   - id: damian
     type: npc
     name: Damian
@@ -1648,14 +1560,6 @@
     link: true
     first_seen: early-1-a-fork-in-the-road
     review: false
-  - id: danovich
-    type: npc
-    name: Danovich
-    path: /npcs/danovich
-    link: true
-    first_seen: '2024-02-15'
-    review: true
-    note: 'similar name: donovich'
   - id: davian-markov
     type: npc
     name: Davian Markov
@@ -1699,8 +1603,8 @@
     path: /npcs/donovich
     link: true
     first_seen: '2024-05-28'
-    review: true
-    note: 'similar name: danovich'
+    review: false
+    aliases: [Danovich]
   - id: dory
     type: npc
     name: Dory
@@ -1762,12 +1666,11 @@
   - id: escher
     type: npc
     name: Escher
-    aliases: [Eren von Schmeren, Escher Von Dresher]
+    aliases: [Escher Von Dresher]
     path: /npcs/escher
     link: true
     first_seen: '2024-11-04'
-    review: true
-    note: 'spelling variants proposed as aliases; different names joined: Eren von Schmeren'
+    review: false
   - id: father-donavich
     type: npc
     name: Father Donavich
@@ -1841,8 +1744,7 @@
     path: /npcs/irabel
     link: true
     first_seen: '2022-11-06'
-    review: true
-    note: discovery was unsure about this one
+    review: false
   - id: ireena
     type: npc
     name: Ireena
@@ -1866,8 +1768,7 @@
     path: /npcs/ithuriel
     link: true
     first_seen: '2024-01-10'
-    review: true
-    note: 'spelling variants proposed as aliases; different names joined: Abbot, Abbott, the Abbot'
+    review: false
   - id: izek
     type: npc
     name: Izek
@@ -1875,8 +1776,7 @@
     path: /npcs/izek
     link: true
     first_seen: early-3-bones-of-st-markovia
-    review: true
-    note: 'spelling variants proposed as aliases; type unclear: npc, pc; different names joined: Isaac, Ischick, Ishick'
+    review: false
   - id: jenny-greenteeth
     type: npc
     name: Jenny Greenteeth
@@ -1884,8 +1784,7 @@
     path: /npcs/jenny-greenteeth
     link: true
     first_seen: early-3-bones-of-st-markovia
-    review: true
-    note: 'spelling variants proposed as aliases; different names joined: Green Witch'
+    review: false
   - id: kala
     type: npc
     name: Kala
@@ -1920,13 +1819,12 @@
     review: false
   - id: khirad
     type: npc
-    name: Khirad
-    aliases: [Kirahd, Kirahs]
+    name: Kirahd
+    aliases: [Kirahs, Khirad]
     path: /npcs/khirad
     link: true
     first_seen: early-3-bones-of-st-markovia
-    review: true
-    note: 'spelling variants proposed as aliases; proposed aliases: Kirahs; different names joined: Kirahs'
+    review: false
   - id: kloven
     type: npc
     name: Kloven
@@ -1964,13 +1862,6 @@
     link: true
     first_seen: '2026-07-02'
     review: false
-  - id: lord-argynvost
-    type: npc
-    name: Lord Argynvost
-    path: /npcs/lord-argynvost
-    link: true
-    first_seen: backstories
-    review: false
   - id: lord-barov
     type: npc
     name: Lord Barov
@@ -1987,8 +1878,7 @@
     path: /npcs/ludmilla
     link: true
     first_seen: early-3-bones-of-st-markovia
-    review: true
-    note: 'spelling variants proposed as aliases; different names joined: Lou Mille'
+    review: false
   - id: lukis
     type: npc
     name: Lukis
@@ -2013,12 +1903,11 @@
   - id: lydia
     type: npc
     name: Lydia
-    aliases: [Baroness of Valeki]
+    aliases: []
     path: /npcs/lydia
     link: true
     first_seen: early-2-the-orphanage
-    review: true
-    note: 'spelling variants proposed as aliases; different names joined: Baroness of Valeki'
+    review: false
   - id: madame-eva
     type: npc
     name: Madame Eva
@@ -2040,8 +1929,7 @@
     path: /npcs/marina
     link: true
     first_seen: '2023-11-28'
-    review: true
-    note: 'spelling variants proposed as aliases; different names joined: Marina/Ireena'
+    review: false
   - id: mayor-sucksalot
     type: npc
     name: Mayor Sucksalot
@@ -2073,12 +1961,11 @@
   - id: mirial
     type: npc
     name: Mirial
-    aliases: [Raven Man]
+    aliases: []
     path: /npcs/mirial
     link: true
     first_seen: '2024-02-08'
-    review: true
-    note: 'spelling variants proposed as aliases; different names joined: Raven Man'
+    review: false
   - id: moe
     type: npc
     name: Moe
@@ -2086,23 +1973,14 @@
     link: true
     first_seen: '2025-10-02'
     review: false
-  - id: mordekainan
-    type: npc
-    name: Mordekainan
-    path: /npcs/mordekainan
-    link: true
-    first_seen: '2026-01-08'
-    review: true
-    note: 'similar name: mordenkainen'
   - id: mordenkainen
     type: npc
     name: Mordenkainen
-    aliases: [Mord]
+    aliases: [Mord, Mordekainan]
     path: /npcs/mordenkainen
     link: true
     first_seen: '2025-04-17'
-    review: true
-    note: 'spelling variants proposed as aliases; similar name: mordekainan; different names joined: Mord'
+    review: false
   - id: morgoth-the-decayer
     type: npc
     name: Morgoth the Decayer
@@ -2126,17 +2004,15 @@
     path: /npcs/muriel
     link: true
     first_seen: '2024-06-20'
-    review: true
-    note: 'spelling variants proposed as aliases; discovery was unsure about this one; different names joined: Amerial, Merial'
+    review: false
   - id: murkul
     type: npc
-    name: Murkul
-    aliases: [Mirkuul, Mikuul]
+    name: Mirkuul
+    aliases: [Mikuul, Murkul]
     path: /npcs/murkul
     link: true
     first_seen: '2025-04-01'
-    review: true
-    note: 'spelling variants proposed as aliases; proposed aliases: Mikuul; different names joined: Mikuul'
+    review: false
   - id: muvash
     type: npc
     name: Muvash
@@ -2153,15 +2029,6 @@
     first_seen: '2023-08-04'
     review: false
     note: 'triage: accepted spelling variants'
-  - id: patty
-    type: npc
-    name: Patty
-    aliases: [Patti, Selma, Simpson Sisters]
-    path: /npcs/patty
-    link: true
-    first_seen: '2024-09-12'
-    review: true
-    note: 'spelling variants proposed as aliases; different names joined: Selma, Simpson Sisters'
   - id: pitwick
     type: npc
     name: PitWick
@@ -2205,44 +2072,23 @@
     link: true
     first_seen: '2023-07-13'
     review: false
-  - id: ricky-bobby
-    type: npc
-    name: Ricky Bobby
-    aliases: [RB, Ricki Bobbi, Ricki Bobby, Ricky Bobbi, Rikki, Rikki Bobbi, Rikki Bobby, Ricki, Riki Bobbi]
-    path: /npcs/ricky-bobby
-    link: true
-    first_seen: '2024-02-15'
-    review: true
-    note: 'proposed aliases: RB, Ricki Bobbi, Ricki Bobby, Ricky Bobbi, Rikki, Rikki Bobbi, Rikki Bobby; proposed aliases:
-      Ricki, Riki Bobbi; different names joined: Rikki'
   - id: rictavio
     type: npc
     name: Rictavio
     aliases: [Ratavio, Richtenstein, Ricktavio, Riki Tiki, Riki Tiki Tavi, RikiTikiTavi, Van Halen, Van Helsing, Von 
-          Richten, Von Richtenstein, Von Rictenstein, Van Blunderbutt, Vanrickerheimer]
+          Richten, Von Richtenstein, Von Rictenstein, Van Blunderbutt, Vanrickerheimer, Van Richten, Van Rickten]
     path: /npcs/rictavio
     link: true
     first_seen: early-3-bones-of-st-markovia
-    review: true
-    note: 'spelling variants proposed as aliases; proposed aliases: Van Blunderbutt, Vanrickerheimer; different names joined:
-      Richtenstein, Riki Tiki, Riki Tiki Tavi, RikiTikiTavi, Van Halen, Van Helsing, Von Richten, Von Richtenstein, Von Rictenstein,
-      Van Blunderbutt, Vanrickerheimer'
-  - id: rihaden
-    type: npc
-    name: Rihaden
-    path: /npcs/rihaden
-    link: true
-    first_seen: '2023-08-22'
-    review: true
-    note: 'similar name: rihadin'
+    review: false
   - id: rihadin
     type: npc
     name: Rihadin
     path: /npcs/rihadin
     link: true
     first_seen: '2024-11-04'
-    review: true
-    note: 'similar name: rihaden'
+    review: false
+    aliases: [Rihaden]
   - id: rodderick
     type: npc
     name: Rodderick
@@ -2266,8 +2112,7 @@
     path: /npcs/sergei
     link: true
     first_seen: '2023-10-11'
-    review: true
-    note: 'discovery was unsure about this one; proposed aliases: Sergei Von Zarovich'
+    review: false
   - id: sir-dameon-hargrow
     type: npc
     name: Sir Dameon Hargrow
@@ -2349,9 +2194,7 @@
     path: /npcs/strahd
     link: true
     first_seen: '2022-11-06'
-    review: true
-    note: 'spelling variants proposed as aliases; triage: dropped generic aliases lord of the land; different names joined:
-      Lord of the Land'
+    review: false
   - id: svrogh
     type: npc
     name: Svrogh
@@ -2362,12 +2205,11 @@
   - id: swick
     type: npc
     name: Swick
-    aliases: [Sniverblen]
+    aliases: []
     path: /npcs/swick
     link: true
     first_seen: '2022-11-06'
-    review: true
-    note: 'spelling variants proposed as aliases; different names joined: Sniverblen'
+    review: false
   - id: sylvanus
     type: npc
     name: Sylvanus
@@ -2405,8 +2247,7 @@
     path: /npcs/tatiana
     link: true
     first_seen: '2023-11-28'
-    review: true
-    note: 'spelling variants proposed as aliases; different names joined: Tati'
+    review: false
   - id: tatyana-federova
     type: npc
     name: Tatyana Federova
@@ -2439,8 +2280,7 @@
     path: /npcs/valentia
     link: true
     first_seen: '2024-08-08'
-    review: true
-    note: 'spelling variants proposed as aliases; discovery was unsure about this one; different names joined: Polenta'
+    review: false
   - id: vampyr
     type: npc
     name: Vampyr
@@ -2448,15 +2288,6 @@
     link: true
     first_seen: '2023-09-19'
     review: false
-  - id: van-richten
-    type: npc
-    name: Van Richten
-    aliases: [Van Rickten]
-    path: /npcs/van-richten
-    link: true
-    first_seen: '2024-02-15'
-    review: false
-    note: 'triage: accepted spelling variants'
   - id: vargas-vilakovich
     type: npc
     name: Vargas Vilakovich
@@ -2464,9 +2295,7 @@
     path: /npcs/vargas-vilakovich
     link: true
     first_seen: early-1-a-fork-in-the-road
-    review: true
-    note: 'spelling variants proposed as aliases; proposed aliases: Vargas Vilochovich; different names joined: Baron von
-      Toodersnoodle, the Baron'
+    review: false
   - id: vasilika
     type: npc
     name: Vasilika
@@ -2525,8 +2354,7 @@
     path: /npcs/wintersplinter
     link: true
     first_seen: '2024-07-11'
-    review: true
-    note: spelling variants proposed as aliases; discovery was unsure about this one
+    review: false
   - id: yahn
     type: npc
     name: Yahn
@@ -2581,12 +2409,11 @@
   - id: zahuun
     type: npc
     name: Zahuun
-    aliases: [Corpse Star, The Corpse Star]
+    aliases: []
     path: /npcs/zahuun
     link: true
     first_seen: '2026-10-06'
-    review: true
-    note: 'spelling variants proposed as aliases; different names joined: Corpse Star, The Corpse Star'
+    review: false
   - id: zrinhalla
     type: npc
     name: Zrinhalla
@@ -2610,8 +2437,7 @@
     path: /pcs/gunny
     link: true
     first_seen: '2022-11-06'
-    review: true
-    note: 'spelling variants proposed as aliases; different names joined: Gunster, Mara'
+    review: false
   - id: knick
     type: pc
     name: Knick
@@ -2619,9 +2445,7 @@
     path: /pcs/knick
     link: true
     first_seen: '2022-11-06'
-    review: true
-    note: 'spelling variants proposed as aliases; triage: dropped generic aliases Kick, Knock; different names joined: Knick-Knac,
-      Nac'
+    review: false
   - id: paul
     type: pc
     name: Paul
@@ -2631,3 +2455,65 @@
     first_seen: '2022-11-06'
     review: false
     note: 'triage: accepted spelling variants'
+  - id: copper-vessel
+    type: item
+    name: Copper vessel
+    aliases: [copper vessel, Pewter vessel]
+    path: /items/copper-vessel
+    link: true
+    first_seen: '2026-09-10'
+    review: false
+  - id: delmor
+    type: location
+    name: Delmor
+    path: /locations/delmor
+    link: true
+    first_seen: ''
+    review: false
+  - id: reformation-center
+    type: location
+    name: Reformation Center
+    path: /locations/reformation-center
+    link: true
+    first_seen: ''
+    review: false
+  - id: argynvolst
+    type: npc
+    name: Argynvolst
+    aliases: [Argenvoltz, Argynvoltz, Argynvost, Lord Argynvolst, Argynvolst's skull, Lord Argynvost]
+    path: /npcs/argynvolst
+    link: true
+    first_seen: backstories
+    review: false
+  - id: baron-dmitri
+    type: npc
+    name: Baron Dmitri
+    aliases: [Baron Krezkov, Dimitri, Dmitri, Baron Dimitri]
+    path: /npcs/baron-dmitri
+    link: true
+    first_seen: '2023-11-07'
+    review: false
+  - id: corpse-star
+    type: npc
+    name: Corpse Star
+    aliases: [The Corpse Star]
+    path: /npcs/corpse-star
+    link: true
+    first_seen: ''
+    review: false
+  - id: rikki-bobbi
+    type: npc
+    name: Rikki Bobbi
+    aliases: [RB, Ricki Bobbi, Ricki Bobby, Ricky Bobbi, Rikki, Rikki Bobby, Ricki, Riki Bobbi, Ricky Bobby]
+    path: /npcs/rikki-bobbi
+    link: true
+    first_seen: '2024-02-15'
+    review: false
+  - id: simpson-sisters
+    type: npc
+    name: Simpson Sisters
+    aliases: [Patti, Selma, Patty]
+    path: /npcs/simpson-sisters
+    link: true
+    first_seen: '2024-09-12'
+    review: false

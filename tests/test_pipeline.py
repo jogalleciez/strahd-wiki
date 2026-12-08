@@ -222,3 +222,22 @@ def test_redaction_with_replacement(tmp_path):
     page = Page(id="sessions/x", markdown="See [Doc](https://docs.google.com/d/1) now.\n")
     assert apply_redactions(page, [{"page": "sessions/x", "text": "[Doc](https://docs.google.com/d/1)", "with": "Doc"}]) == []
     assert page.markdown == "See Doc now.\n"
+
+
+def test_matcher_apostrophes_and_case():
+    study = ent.Entity(id="kazans-study", type="location", name="Kazan's Study")
+    pool = ent.Entity(id="seer-pool", type="location", name="Seer Pool")
+    hold = ent.Entity(id="argynvostholt", type="location", name="Argynvostholt", aliases=["the Hold"])
+    eva = ent.Entity(id="eva", type="npc", name="Eva")
+    m = ent.Matcher([study, pool, hold, eva])
+    found = [(x.group(0), e.id) for x, e in m.find("In Kazan’s Study by the seer pool. We reach the Hold. He breaks the hold. eva.")]
+    assert found == [("Kazan’s Study", "kazans-study"), ("seer pool", "seer-pool"), ("the Hold", "argynvostholt")]
+    assert link_first_mentions("Kazan’s Study.", m) == "[Kazan’s Study](/locations/kazans-study)."
+
+
+def test_matcher_case_variants_and_connectors():
+    vessel = ent.Entity(id="copper-vessel", type="item", name="Copper vessel", aliases=["copper vessel"])
+    pond = ent.Entity(id="pond-of-light", type="location", name="Pond of Light")
+    m = ent.Matcher([vessel, pond])
+    found = [(x.group(0), e.id) for x, e in m.find("the copper vessel near the pond of Light")]
+    assert found == [("copper vessel", "copper-vessel"), ("pond of Light", "pond-of-light")]
