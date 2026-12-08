@@ -203,10 +203,21 @@ plugins:
       priority: 5
       condition: not-index
   - source: "@quartz-community/comments"
-    enabled: false
+    enabled: true
     options:
       provider: giscus
-      options: {}
+      options:
+        # Comments are GitHub Discussions in this repo, one thread per page path.
+        # Announcements: only maintainers can start threads, so threads come from giscus.
+        repo: jogalleciez/strahd-wiki
+        repoId: R_kgDOWK1zQg
+        category: Announcements
+        categoryId: DIC_kwDOWK1zQs4DM75X
+        mapping: pathname
+        strict: true
+        reactionsEnabled: true
+        inputPosition: top
+        lang: en
     layout:
       position: afterBody
       priority: 10
@@ -214,6 +225,7 @@ plugins:
     enabled: true
     options:
       links:
+        How to help: /meta/how-to-help
         Source on GitHub: https://github.com/jogalleciez/strahd-wiki
     layout:
       position: footer
