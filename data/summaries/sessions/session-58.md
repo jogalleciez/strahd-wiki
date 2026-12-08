@@ -1,0 +1,1 @@
+These are very short notes listing a fight with Rihadin, dire wolves and the Roc, and mentioning Rikki Bobbi. The notes end with Belat asking Paul to walk the path of righteousness with him and Paul agreeing to go to the Amber Temple.

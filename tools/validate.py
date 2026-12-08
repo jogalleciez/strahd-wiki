@@ -13,6 +13,8 @@ from tools.common import TYPE_FOLDERS, Paths, alias_slug, split_frontmatter, wri
 MAX_BYTES = 25 * 1024 * 1024
 LINK = re.compile(r"!?\[[^\]\n]*\]\(([^)\s]+)(?:\s+\"[^\"]*\")?\)")
 CODE = re.compile(r"```.*?```|`[^`\n]*`", re.S)
+# [[Page]] or [[Page|text]], but not an escaped bracket before a link: \[[Izek](/npcs/izek)
+WIKILINK = re.compile(r"(?<!\\)\[\[[^\[\]\n]+\]\]")
 KEY_PATTERNS = {
     "Anthropic key": r"sk-ant-[A-Za-z0-9_-]{20,}",
     "GitHub token": r"\b(?:ghp|gho|ghu|ghs|ghr)_[A-Za-z0-9]{30,}|github_pat_[A-Za-z0-9_]{40,}",
@@ -71,7 +73,7 @@ def run(p: Paths, sessions_only: bool = False) -> tuple[list[str], list[str]]:
         for k in required:
             if k not in meta:
                 errors.append(f"{rel}: missing frontmatter key {k!r}")
-        if "[[" in CODE.sub("", body):
+        if WIKILINK.search(CODE.sub("", body)):
             errors.append(f"{rel}: contains a [[wikilink]]")
         if folder in ENTITY_FOLDERS:
             m = re.search(r"^## Appearances[ \t]*\n(.*?)(?=^## |\Z)", body, re.S | re.M)

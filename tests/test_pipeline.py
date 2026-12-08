@@ -241,3 +241,10 @@ def test_matcher_case_variants_and_connectors():
     m = ent.Matcher([vessel, pond])
     found = [(x.group(0), e.id) for x, e in m.find("the copper vessel near the pond of Light")]
     assert found == [("copper vessel", "copper-vessel"), ("pond of Light", "pond-of-light")]
+
+
+def test_escaped_bracket_before_link_is_not_a_wikilink(tmp_path):
+    p = good_site(tmp_path)
+    write_page(p, "sessions/b.md", {"title": "b", "description": "d", "tags": []}, "\[[Knick](/pcs/knick) is an ally\]\n")
+    errors, _ = validate.run(p)
+    assert not any("wikilink" in e for e in errors), errors

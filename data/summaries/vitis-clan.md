@@ -1,0 +1,1 @@
+The Vitis Clan was Belat's clan, whose oral histories traced its beginning back to Bahamut, described as its progenitor and great deity. ([Session 47: The destruction of Vallaki](/sessions/2025-10-23))

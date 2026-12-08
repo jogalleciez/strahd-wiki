@@ -1,0 +1,1 @@
+Talor appeared in a vision of Knick's as one of three druidic order gods, with Malakai and Milar, who withered and merged into a single being, Mirkuul, God of Decay. ([Session 39](/sessions/2025-04-01))
