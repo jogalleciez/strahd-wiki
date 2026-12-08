@@ -96,7 +96,7 @@
     "number": null,
     "heading": "8.22.23",
     "words": 975,
-    "sha256": "9af9a068aaccd12ba39ca4b85538673b09977733bc9af4a3a10e9bb0bb24adef"
+    "sha256": "0904a7099e774269b9abd86602c62c71605d1b582320045ae4e852aa8e126ffd"
   },
   {
     "id": "sessions/2023-09-05",
@@ -206,7 +206,7 @@
     "number": null,
     "heading": "2.8.24",
     "words": 485,
-    "sha256": "2bc65f0772faca03cec21416c492402b6c3925f5ba8e06321d86b8f23c50b388"
+    "sha256": "22e10a4a291be8ceea085c2dda4d4f0349c78773c71cfd4859b64e0694699aa0"
   },
   {
     "id": "sessions/2024-02-15",
@@ -227,8 +227,8 @@
     "date": "2024-02-22",
     "number": null,
     "heading": "2.22.24",
-    "words": 446,
-    "sha256": "d0facd383e2fbf6023b5e3a756a340a66d66b803f18fcd8dbbd111ecd77e60f1"
+    "words": 444,
+    "sha256": "092ce87b2a66934e33397abc405e28aca8e15df3269a98efb22152a9d0a39069"
   },
   {
     "id": "sessions/2024-03-28",
