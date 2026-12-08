@@ -9,6 +9,8 @@ Gunny, whose given name is Mara, was a half-elf fighter of the dusk elf sub-race
 
 ## Details
 
+![Portrait of Gunny|320](/assets/pcs/gunny.webp)
+
 ## Appearances
 
 - [November 6, 2022](/sessions/2022-11-06)

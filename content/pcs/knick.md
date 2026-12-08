@@ -9,6 +9,8 @@ Knick, also called Knick-Knac, was a 3-foot-tall forest gnome smuggler who wild-
 
 ## Details
 
+![Portrait of Knick](/assets/pcs/knick.webp)
+
 ## Appearances
 
 - [November 6, 2022](/sessions/2022-11-06)

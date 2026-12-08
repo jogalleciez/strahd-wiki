@@ -9,6 +9,8 @@ Paul Featherstone was a 15-year-old cleric who handled books and shipments for h
 
 ## Details
 
+![Portrait of Paul](/assets/pcs/paul.webp)
+
 ## Appearances
 
 - [November 6, 2022](/sessions/2022-11-06)
