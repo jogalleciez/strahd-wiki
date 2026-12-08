@@ -2,12 +2,10 @@
 # keeping the log verbatim. Never write the removed text's URLs here: this file is public.
 #
 # strip_links: links to these hosts are unlinked on every page. A [label](url)
-# keeps its label; a bare URL becomes "(link not published)". These are files
-# shared from players' Drives (the Tome chapters, a Monster Manual doc), held back
-# until Jacob decides whether they should be public.
-strip_links:
-  - drive.google.com
-  - docs.google.com
+# keeps its label; a bare URL becomes "(link not published)". Empty: the Drive and
+# Docs links in the log (Tome chapters, a Monster Manual doc) are published, as
+# Jacob decided on 2026-12-08.
+strip_links: []
 #
 # redactions: exact passages to drop from one page (`with` optionally replaces them).
 redactions: []
