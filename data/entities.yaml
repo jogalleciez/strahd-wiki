@@ -1817,14 +1817,6 @@
     link: true
     first_seen: '2025-05-22'
     review: false
-  - id: khirad
-    type: npc
-    name: Kirahd
-    aliases: [Kirahs, Khirad]
-    path: /npcs/khirad
-    link: true
-    first_seen: early-3-bones-of-st-markovia
-    review: false
   - id: kloven
     type: npc
     name: Kloven
@@ -2004,14 +1996,6 @@
     path: /npcs/muriel
     link: true
     first_seen: '2024-06-20'
-    review: false
-  - id: murkul
-    type: npc
-    name: Mirkuul
-    aliases: [Mikuul, Murkul]
-    path: /npcs/murkul
-    link: true
-    first_seen: '2025-04-01'
     review: false
   - id: muvash
     type: npc
@@ -2516,4 +2500,20 @@
     path: /npcs/simpson-sisters
     link: true
     first_seen: '2024-09-12'
+    review: false
+  - id: kirahd
+    type: npc
+    name: Kirahd
+    aliases: [Kirahs, Khirad]
+    path: /npcs/kirahd
+    link: true
+    first_seen: early-3-bones-of-st-markovia
+    review: false
+  - id: mirkuul
+    type: npc
+    name: Mirkuul
+    aliases: [Mikuul, Murkul]
+    path: /npcs/mirkuul
+    link: true
+    first_seen: '2025-04-01'
     review: false

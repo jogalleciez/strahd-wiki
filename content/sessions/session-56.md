@@ -11,7 +11,7 @@ log_heading: Session 56- Talk talk talkety talk and a scary dog
 
 [Argynvolst](/npcs/argynvolst) is free and [the Hold](/locations/argynvostholt) proper belongs to [the Yangonators](/factions/yangonators).
 
-[Paul](/pcs/paul) pulls out the locket and consults [Kirahd](/npcs/khirad) regarding its usefulness in binding [Vampyr](/npcs/vampyr). Kirahd tells him that it is possible and says to open it.
+[Paul](/pcs/paul) pulls out the locket and consults [Kirahd](/npcs/kirahd) regarding its usefulness in binding [Vampyr](/npcs/vampyr). Kirahd tells him that it is possible and says to open it.
 
 “Kirahd, you have been *so GOOD* to me,” Paul exclaims with more than a hint of sarcasm. “Thanks for helping me not die. Now, would you please help me open this locket?”
 
@@ -25,7 +25,7 @@ Knick asks Paul how he got the locket open and then cautions him when Paul expla
 
 After Knick beds down, he falls into a light sleep and a lucid dream grips him.
 
-3 Druidic entities, covered in thorny branches and vines, stand in a sort of tortured stasis. [Mirkuul](/npcs/murkul) stands at a distance.
+3 Druidic entities, covered in thorny branches and vines, stand in a sort of tortured stasis. [Mirkuul](/npcs/mirkuul) stands at a distance.
 
 “Do you know why I involved you? Because, unlike the righteous, you are honest. In the end, when the darkness closes in, you do not pray for virtue, you pray for power,” Mirkuul’s sinewy voice slithers into Knicks mind.
 

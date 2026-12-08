@@ -33,7 +33,7 @@ Belat has to rip the door off the hinges to get into the shop with. Heinrich tel
 
 We’re fighting vampires. Knick is talking with Heinrich when he hears the vampires escape.
 
--One of the vampires communicates with Paul. His name is [Khirad](/npcs/khirad). He offers knowledge. Paul asks about [Strahd](/npcs/strahd), Lord of [Barovia](/locations/barovia). He learns that Strahd is also under the control of another entity like Khirad. Images of Strahd flood Paul’s mind of suffering and pain, trapped in a temple of tombs on the side of a mountain. Strahd places his hand on one of the tombs, and sees a vision of a huge bat.
+-One of the vampires communicates with Paul. His name is [Khirad](/npcs/kirahd). He offers knowledge. Paul asks about [Strahd](/npcs/strahd), Lord of [Barovia](/locations/barovia). He learns that Strahd is also under the control of another entity like Khirad. Images of Strahd flood Paul’s mind of suffering and pain, trapped in a temple of tombs on the side of a mountain. Strahd places his hand on one of the tombs, and sees a vision of a huge bat.
 
 During the battle, one of the vampires yells at Belat, “It doesn’t matter what you do, we are already in the town!”
 
