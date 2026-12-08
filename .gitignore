@@ -12,3 +12,14 @@ replit.nix
 .quartz/
 quartz/cli/tui/dist/
 .turbo/
+
+# strahd-wiki
+!content/.obsidian/
+content/.obsidian/*
+!content/.obsidian/app.json
+raw/
+data/work/
+.venv/
+__pycache__/
+.pytest_cache/
+*.zip
