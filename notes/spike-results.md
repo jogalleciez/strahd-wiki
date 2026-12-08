@@ -32,3 +32,10 @@ Proposed split rule: a session starts at a line matching `^\d{1,2}\.\d{1,2}\.\d{
 - There is also a `ttrpg` template (Obsidian template plus a Leaflet maps plugin and a D&D theme). Not needed for v1.
 - The default config already includes `alias-redirects`, `backlinks`, `graph`, `search`, `cname`, a `footer` plugin with static links, and `comments` (giscus, disabled).
 - `npm i` warns that esbuild's install script was not approved. The build still works.
+
+## Phase 1: Cloudflare Pages
+
+- Project `strahd-wiki`, created through the API on 2026-12-08. `strahd-wiki.pages.dev` belongs to someone else, so this project is **`strahd-wiki-bzl.pages.dev`**. Previews are `<hash>.strahd-wiki-bzl.pages.dev`.
+- Custom domain `strahd.jtrain.games`: a proxied CNAME to `strahd-wiki-bzl.pages.dev`. It overrides the zone's `*.jtrain.games` wildcard (Porkbun URL forwarding to linktr.ee).
+- The build image installs Python dependencies when it sees `pyproject.toml` (`pip install .`), which fails. The site doesn't need Python, so the project sets `SKIP_DEPENDENCY_INSTALL=1`, and the build command installs npm packages itself:
+  `npm ci && git fetch --unshallow && npx quartz plugin install && npx quartz build`, output `public`, `NODE_VERSION=24`.
