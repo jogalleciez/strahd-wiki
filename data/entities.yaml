@@ -1,0 +1,2633 @@
+# Canonical entities for the wiki. The pipeline reads this; Jacob decides it.
+# - review: true blocks the pipeline until Jacob merges, renames or confirms the entry.
+# - link: false stops automatic linking (for names that are also common words).
+# - ignore: true marks noise. Keep the entry so discovery doesn't add it back.
+  - id: baba-lysagas-coven
+    type: faction
+    name: Baba Lysaga's coven
+    aliases: [Baba’s coven]
+    path: /factions/baba-lysagas-coven
+    link: true
+    first_seen: '2026-04-02'
+    review: false
+    note: 'triage: accepted spelling variants'
+  - id: bitter-roots
+    type: faction
+    name: Bitter Roots
+    path: /factions/bitter-roots
+    link: true
+    first_seen: backstories
+    review: false
+  - id: church-of-gnome
+    type: faction
+    name: Church of Gnome
+    aliases: [CoG]
+    path: /factions/church-of-gnome
+    link: true
+    first_seen: '2025-10-23'
+    review: false
+    note: 'triage: accepted spelling variants'
+  - id: clan-vitus
+    type: faction
+    name: Clan Vitus
+    aliases: [Vitus clan]
+    path: /factions/clan-vitus
+    link: true
+    first_seen: backstories
+    review: false
+    note: 'triage: accepted spelling variants'
+  - id: donovich-family
+    type: faction
+    name: Donovich Family
+    aliases: [Donoviches]
+    path: /factions/donovich-family
+    link: true
+    first_seen: '2024-10-17'
+    review: false
+    note: 'triage: accepted spelling variants'
+  - id: dusk-elves
+    type: faction
+    name: Dusk Elves
+    aliases: [dusk elf, dusk elves]
+    path: /factions/dusk-elves
+    link: true
+    first_seen: '2022-11-06'
+    review: false
+    note: 'triage: accepted spelling variants'
+  - id: featherstone-family-and-friends
+    type: faction
+    name: Featherstone Family and Friends
+    aliases: [Featherstones]
+    path: /factions/featherstone-family-and-friends
+    link: true
+    first_seen: backstories
+    review: false
+    note: 'triage: accepted spelling variants'
+  - id: forest-folk
+    type: faction
+    name: Forest Folk
+    aliases: [FF, forest folk]
+    path: /factions/forest-folk
+    link: true
+    first_seen: '2024-05-28'
+    review: false
+    note: 'triage: accepted spelling variants'
+  - id: harpers
+    type: faction
+    name: Harpers
+    path: /factions/harpers
+    link: true
+    first_seen: '2024-06-20'
+    review: false
+  - id: keepers-of-the-feather
+    type: faction
+    name: Keepers of the Feather
+    aliases: [Bird of the Feather, Birds of the Feather, Keeper of the Feather]
+    path: /factions/keepers-of-the-feather
+    link: true
+    first_seen: '2024-08-08'
+    review: false
+    note: 'triage: accepted spelling variants'
+  - id: marikov-family
+    type: faction
+    name: Marikov Family
+    aliases: [Marikov's, Marikovs, Markovia's spy network, Marikov, Marikov clan, Markov family]
+    path: /factions/marikov-family
+    link: true
+    first_seen: '2024-10-17'
+    review: true
+    note: "spelling variants proposed as aliases; discovery was unsure about this one; proposed aliases: Marikov, Marikov
+      clan; triage: merged markov-family (Markov family); different names joined: Markovia's spy network"
+  - id: molikov-clan
+    type: faction
+    name: Molikov Clan
+    path: /factions/molikov-clan
+    link: true
+    first_seen: '2024-06-20'
+    review: false
+  - id: mongrel-folk
+    type: faction
+    name: Mongrel Folk
+    path: /factions/mongrel-folk
+    link: true
+    first_seen: '2025-06-26'
+    review: false
+  - id: mountain-folk
+    type: faction
+    name: Mountain Folk
+    aliases: [Kavani, MF]
+    path: /factions/mountain-folk
+    link: true
+    first_seen: '2024-06-20'
+    review: true
+    note: 'spelling variants proposed as aliases; different names joined: Kavani'
+  - id: night-parade
+    type: faction
+    name: Night Parade
+    aliases: [NP, Nightmare Court]
+    path: /factions/night-parade
+    link: true
+    first_seen: '2024-06-20'
+    review: true
+    note: 'spelling variants proposed as aliases; proposed aliases: Nightmare Court; different names joined: Nightmare Court'
+  - id: order-of-the-silver-dragon
+    type: faction
+    name: Order of the Silver Dragon
+    aliases: [Order of the Dragon, Order of the Silver Dragons, Order of the Sliver Dragon, the Order]
+    path: /factions/order-of-the-silver-dragon
+    link: true
+    first_seen: backstories
+    review: false
+    note: 'triage: accepted spelling variants'
+  - id: practicals
+    type: faction
+    name: Practicals
+    path: /factions/practicals
+    link: true
+    first_seen: '2025-06-12'
+    review: true
+    note: discovery was unsure about this one
+  - id: quill-of-truth
+    type: faction
+    name: Quill of Truth
+    path: /factions/quill-of-truth
+    link: true
+    first_seen: '2025-05-22'
+    review: false
+  - id: revenants
+    type: faction
+    name: Revenants
+    path: /factions/revenants
+    link: true
+    first_seen: '2025-06-12'
+    review: false
+  - id: swords-of-everesca
+    type: faction
+    name: Swords of Everesca
+    path: /factions/swords-of-everesca
+    link: true
+    first_seen: backstories
+    review: false
+  - id: the-yangonators
+    type: faction
+    name: The Yangonators
+    path: /factions/the-yangonators
+    link: true
+    first_seen: '2023-10-11'
+    review: false
+  - id: underhill
+    type: faction
+    name: Underhill
+    path: /factions/underhill
+    link: true
+    first_seen: '2025-05-22'
+    review: true
+    note: discovery was unsure about this one
+  - id: vistani
+    type: faction
+    name: Vistani
+    aliases: [visitani, Vistaini]
+    path: /factions/vistani
+    link: true
+    first_seen: '2022-11-06'
+    review: false
+    note: 'triage: accepted spelling variants'
+  - id: vitis-clan
+    type: faction
+    name: Vitis Clan
+    path: /factions/vitis-clan
+    link: true
+    first_seen: '2025-10-23'
+    review: false
+  - id: von-zarovich-family
+    type: faction
+    name: Von Zarovich family
+    aliases: [Von Zorovich]
+    path: /factions/von-zarovich-family
+    link: true
+    first_seen: '2025-06-12'
+    review: false
+    note: 'triage: accepted spelling variants'
+  - id: watcher-family
+    type: faction
+    name: Watcher Family
+    aliases: [watchers, Watchers, Red Cloaks, Watcher Boys]
+    path: /factions/watcher-family
+    link: true
+    first_seen: early-1-a-fork-in-the-road
+    review: true
+    note: 'spelling variants proposed as aliases; proposed aliases: Red Cloaks, Watcher Boys; different names joined: Red
+      Cloaks'
+  - id: yangonators
+    type: faction
+    name: Yangonators
+    aliases: [Yangos, Yeenganators, Yango's]
+    path: /factions/yangonators
+    link: true
+    first_seen: '2024-05-28'
+    review: true
+    note: "spelling variants proposed as aliases; proposed aliases: Avatars, Yango's, yangon; triage: dropped generic aliases
+      Avatars, yangon; different names joined: Yangos, Yango's"
+  - id: yangonistas
+    type: faction
+    name: Yangonistas
+    path: /factions/yangonistas
+    link: true
+    first_seen: '2025-05-22'
+    review: true
+    note: discovery was unsure about this one
+  - id: 1417-red-dragon-crush
+    type: item
+    name: 1417 Red Dragon crush
+    path: /items/1417-red-dragon-crush
+    link: true
+    first_seen: '2025-02-13'
+    review: false
+  - id: amber-shard
+    type: item
+    name: amber shard
+    aliases: [shard of Amber]
+    path: /items/amber-shard
+    link: true
+    first_seen: '2026-01-08'
+    review: false
+    note: 'triage: accepted spelling variants'
+  - id: amulet-of-blinding-light
+    type: item
+    name: Amulet of Blinding Light
+    path: /items/amulet-of-blinding-light
+    link: true
+    first_seen: '2024-03-28'
+    review: true
+    note: discovery was unsure about this one
+  - id: ancient-fey-artifact
+    type: item
+    name: Ancient fey artifact
+    aliases: []
+    path: /items/ancient-fey-artifact
+    link: true
+    first_seen: '2024-09-24'
+    review: true
+    note: 'spelling variants proposed as aliases; discovery was unsure about this one; triage: dropped generic aliases wand'
+  - id: ashes-of-argynvolst
+    type: item
+    name: Ashes of Argynvolst
+    path: /items/ashes-of-argynvolst
+    link: true
+    first_seen: '2024-03-28'
+    review: false
+  - id: bandolier-of-vial-holding
+    type: item
+    name: Bandolier of Vial Holding
+    path: /items/bandolier-of-vial-holding
+    link: true
+    first_seen: '2025-04-17'
+    review: false
+  - id: bell-of-cleansing
+    type: item
+    name: Bell of Cleansing
+    path: /items/bell-of-cleansing
+    link: true
+    first_seen: '2025-11-20'
+    review: false
+  - id: blood-spear
+    type: item
+    name: Blood Spear
+    aliases: [blood spear]
+    path: /items/blood-spear
+    link: true
+    first_seen: '2025-02-13'
+    review: true
+    note: spelling variants proposed as aliases; discovery was unsure about this one
+  - id: bones-of-st-markovia
+    type: item
+    name: Bones of St. Markovia
+    path: /items/bones-of-st-markovia
+    link: true
+    first_seen: early-2-the-orphanage
+    review: false
+  - id: bright-blade
+    type: item
+    name: Bright Blade
+    path: /items/bright-blade
+    link: true
+    first_seen: '2025-02-27'
+    review: false
+  - id: elixir-of-the-mists
+    type: item
+    name: Elixir of the Mists
+    path: /items/elixir-of-the-mists
+    link: true
+    first_seen: '2023-08-22'
+    review: false
+  - id: everlasting-torch
+    type: item
+    name: Everlasting Torch
+    path: /items/everlasting-torch
+    link: true
+    first_seen: '2023-10-03'
+    review: false
+  - id: forty-winks-pocket-watch
+    type: item
+    name: Forty Winks Pocket Watch
+    aliases: []
+    path: /items/forty-winks-pocket-watch
+    link: true
+    first_seen: '2023-08-04'
+    review: false
+    note: 'triage: dropped generic aliases watch; triage: accepted spelling variants'
+  - id: gallowswind-lift-assembly
+    type: item
+    name: Gallowswind Lift Assembly
+    aliases: [JET PACK]
+    path: /items/gallowswind-lift-assembly
+    link: true
+    first_seen: '2026-02-22'
+    review: true
+    note: 'spelling variants proposed as aliases; triage: dropped generic aliases jet pack; different names joined: JET PACK'
+  - id: gator-armor
+    type: item
+    name: Gator Armor
+    aliases: [Alligator Armor]
+    path: /items/gator-armor
+    link: true
+    first_seen: '2025-06-12'
+    review: false
+    note: 'triage: accepted spelling variants'
+  - id: hat-of-false-identification
+    type: item
+    name: Hat of False Identification
+    path: /items/hat-of-false-identification
+    link: true
+    first_seen: '2025-04-17'
+    review: false
+  - id: heart-of-sorrow
+    type: item
+    name: Heart of Sorrow
+    aliases: [Strahd's heart]
+    path: /items/heart-of-sorrow
+    link: true
+    first_seen: '2026-11-19'
+    review: false
+    note: 'triage: accepted spelling variants'
+  - id: heirloom-gemstones
+    type: item
+    name: Heirloom gemstones
+    aliases: []
+    path: /items/heirloom-gemstones
+    link: true
+    first_seen: '2024-06-20'
+    review: false
+    note: 'triage: dropped generic aliases gem, gemstones; triage: accepted spelling variants'
+  - id: holy-symbol-of-ravenkind
+    type: item
+    name: Holy Symbol of Ravenkind
+    aliases: [Paul's amulet]
+    path: /items/holy-symbol-of-ravenkind
+    link: true
+    first_seen: '2025-02-13'
+    review: true
+    note: "spelling variants proposed as aliases; similar name: symbol-of-ravenkind; triage: dropped generic aliases medallion;
+      different names joined: Paul's amulet"
+  - id: ioun-stone
+    type: item
+    name: Ioun Stone
+    aliases: [ioun stone, Ioun Stone of Insight, rose-colored stone]
+    path: /items/ioun-stone
+    link: true
+    first_seen: '2023-09-19'
+    review: false
+    note: 'triage: accepted spelling variants'
+  - id: ithuriels-feathers
+    type: item
+    name: Ithuriel's Feathers
+    path: /items/ithuriels-feathers
+    link: true
+    first_seen: '2025-07-31'
+    review: false
+  - id: keepers-whistle
+    type: item
+    name: Keeper's Whistle
+    aliases: [Raven Keeper's Whistle]
+    path: /items/keepers-whistle
+    link: true
+    first_seen: '2024-10-17'
+    review: false
+    note: 'triage: accepted spelling variants'
+  - id: locket
+    type: item
+    name: Locket
+    aliases: [locket with an X, Felix's locket, Felix's pendant]
+    path: /items/locket
+    link: true
+    first_seen: early-2-the-orphanage
+    review: true
+    note: "spelling variants proposed as aliases; proposed aliases: Felix's locket, Felix's pendant; proposed aliases: the
+      locket; triage: dropped generic aliases the locket; different names joined: Felix's pendant"
+  - id: madness
+    type: item
+    name: Madness
+    aliases: [Madness the Rapier]
+    path: /items/madness
+    link: true
+    first_seen: '2023-07-13'
+    review: false
+    note: 'triage: accepted spelling variants'
+  - id: magical-horseshoes
+    type: item
+    name: magical horseshoes
+    path: /items/magical-horseshoes
+    link: true
+    first_seen: '2025-10-02'
+    review: false
+  - id: mayhem
+    type: item
+    name: Mayhem
+    aliases: [Mayhem the War Hammer]
+    path: /items/mayhem
+    link: true
+    first_seen: '2023-07-13'
+    review: false
+    note: 'triage: accepted spelling variants'
+  - id: mirkuuls-book
+    type: item
+    name: Mirkuul's book
+    aliases: [ethereal book]
+    path: /items/mirkuuls-book
+    link: true
+    first_seen: session-56
+    review: false
+    note: 'triage: accepted spelling variants'
+  - id: monster-hunters-handbook
+    type: item
+    name: Monster Hunters Handbook
+    path: /items/monster-hunters-handbook
+    link: true
+    first_seen: '2023-08-22'
+    review: false
+  - id: mood-pendant
+    type: item
+    name: Mood Pendant
+    aliases: [black crystal pendant, black teardrop pendant]
+    path: /items/mood-pendant
+    link: true
+    first_seen: '2025-03-20'
+    review: false
+    note: 'triage: accepted spelling variants'
+  - id: oath-celestial
+    type: item
+    name: Oath Celestial
+    path: /items/oath-celestial
+    link: true
+    first_seen: '2026-04-23'
+    review: false
+  - id: oil-of-sharpness
+    type: item
+    name: Oil of Sharpness
+    path: /items/oil-of-sharpness
+    link: true
+    first_seen: '2026-03-15'
+    review: false
+  - id: ornithologists-guide-to-barovia
+    type: item
+    name: Ornithologists Guide to Barovia
+    path: /items/ornithologists-guide-to-barovia
+    link: true
+    first_seen: '2023-07-13'
+    review: false
+  - id: pewter-vessel
+    type: item
+    name: Pewter vessel
+    aliases: [copper vessel]
+    path: /items/pewter-vessel
+    link: true
+    first_seen: '2026-09-10'
+    review: true
+    note: 'spelling variants proposed as aliases; discovery was unsure about this one; triage: dropped generic aliases copper
+      pot'
+  - id: pipes-of-haunting
+    type: item
+    name: Pipes of Haunting
+    path: /items/pipes-of-haunting
+    link: true
+    first_seen: '2026-03-15'
+    review: false
+  - id: potion-of-mist-walking
+    type: item
+    name: Potion of Mist Walking
+    path: /items/potion-of-mist-walking
+    link: true
+    first_seen: '2023-08-04'
+    review: false
+  - id: puzzle-box
+    type: item
+    name: Puzzle Box
+    aliases: [wooden puzzle box]
+    path: /items/puzzle-box
+    link: true
+    first_seen: '2025-06-12'
+    review: false
+    note: 'triage: accepted spelling variants'
+  - id: ravens-song-music-box
+    type: item
+    name: Ravens-song music box
+    path: /items/ravens-song-music-box
+    link: true
+    first_seen: early-1-a-fork-in-the-road
+    review: false
+  - id: scroll-of-ancient-aid
+    type: item
+    name: Scroll of Ancient Aid
+    path: /items/scroll-of-ancient-aid
+    link: true
+    first_seen: '2024-09-24'
+    review: false
+  - id: scroll-of-resurrection
+    type: item
+    name: Scroll of Resurrection
+    path: /items/scroll-of-resurrection
+    link: true
+    first_seen: '2025-03-20'
+    review: false
+  - id: sigil-of-ravenkind
+    type: item
+    name: Sigil of Ravenkind
+    aliases: [Hold Vampires amulet]
+    path: /items/sigil-of-ravenkind
+    link: true
+    first_seen: '2024-09-03'
+    review: true
+    note: 'spelling variants proposed as aliases; discovery was unsure about this one; different names joined: Hold Vampires
+      amulet'
+  - id: spear-of-the-huntress
+    type: item
+    name: Spear of the Huntress
+    path: /items/spear-of-the-huntress
+    link: true
+    first_seen: '2024-10-17'
+    review: true
+    note: discovery was unsure about this one
+  - id: stone-of-good-luck
+    type: item
+    name: Stone of Good Luck
+    path: /items/stone-of-good-luck
+    link: true
+    first_seen: '2026-03-15'
+    review: false
+  - id: strahd-dummy
+    type: item
+    name: Strahd Dummy
+    aliases: []
+    path: /items/strahd-dummy
+    link: true
+    first_seen: '2025-06-12'
+    review: false
+    note: 'triage: dropped generic aliases marionette; triage: accepted spelling variants'
+  - id: strahds-autobiography
+    type: item
+    name: Strahd's Autobiography
+    aliases: []
+    path: /items/strahds-autobiography
+    link: true
+    first_seen: '2023-08-22'
+    review: false
+    note: 'triage: dropped generic aliases Tome; triage: accepted spelling variants'
+  - id: strahds-diary
+    type: item
+    name: Strahd's Diary
+    aliases: [Strahd's diary]
+    path: /items/strahds-diary
+    link: true
+    first_seen: '2024-02-08'
+    review: false
+    note: 'triage: accepted spelling variants'
+  - id: strahds-journal
+    type: item
+    name: Strahd's journal
+    aliases: [Strahd’s autobio]
+    path: /items/strahds-journal
+    link: true
+    first_seen: '2024-02-22'
+    review: false
+    note: 'triage: accepted spelling variants'
+  - id: sunsword
+    type: item
+    name: Sunsword
+    aliases: [Sun Sword, Sword of Light]
+    path: /items/sunsword
+    link: true
+    first_seen: '2022-11-06'
+    review: true
+    note: 'spelling variants proposed as aliases; proposed aliases: Sun Sword, Sword of Light; triage: dropped generic aliases
+      sword of sunlight; different names joined: Sword of Light'
+  - id: symbol-of-ravenkind
+    type: item
+    name: Symbol of Ravenkind
+    path: /items/symbol-of-ravenkind
+    link: true
+    first_seen: '2025-08-21'
+    review: true
+    note: 'similar name: holy-symbol-of-ravenkind'
+  - id: the-ancestry-tome
+    type: item
+    name: The Ancestry Tome
+    path: /items/the-ancestry-tome
+    link: true
+    first_seen: backstories
+    review: false
+  - id: tombstone-shield
+    type: item
+    name: Tombstone Shield
+    path: /items/tombstone-shield
+    link: true
+    first_seen: '2023-12-26'
+    review: false
+  - id: tome-of-strahd
+    type: item
+    name: Tome of Strahd
+    path: /items/tome-of-strahd
+    link: true
+    first_seen: '2025-06-26'
+    review: false
+  - id: tooth-fairy-summoner
+    type: item
+    name: Tooth fairy summoner
+    aliases: [tooth fairy]
+    path: /items/tooth-fairy-summoner
+    link: true
+    first_seen: '2023-11-28'
+    review: false
+    note: 'triage: accepted spelling variants'
+  - id: twilight-crest
+    type: item
+    name: Twilight Crest
+    path: /items/twilight-crest
+    link: true
+    first_seen: '2024-09-24'
+    review: false
+  - id: urn-of-argynvost
+    type: item
+    name: Urn of Argynvost
+    path: /items/urn-of-argynvost
+    link: true
+    first_seen: '2025-07-31'
+    review: true
+    note: 'similar name: urn-of-argynvostholt'
+  - id: urn-of-argynvostholt
+    type: item
+    name: Urn of Argynvostholt
+    path: /items/urn-of-argynvostholt
+    link: true
+    first_seen: '2024-09-24'
+    review: true
+    note: 'similar name: urn-of-argynvost'
+  - id: void-seal
+    type: item
+    name: Void Seal
+    aliases: [void seal, Void Stamp]
+    path: /items/void-seal
+    link: true
+    first_seen: '2024-09-03'
+    review: false
+    note: 'triage: accepted spelling variants'
+  - id: wand-of-magic-detection
+    type: item
+    name: Wand of Magic Detection
+    path: /items/wand-of-magic-detection
+    link: true
+    first_seen: '2023-10-03'
+    review: false
+  - id: wedding-ring
+    type: item
+    name: wedding ring
+    path: /items/wedding-ring
+    link: true
+    first_seen: '2026-01-08'
+    review: false
+  - id: winter-wolf-teeth
+    type: item
+    name: winter wolf teeth
+    path: /items/winter-wolf-teeth
+    link: true
+    first_seen: '2025-11-20'
+    review: false
+  - id: abbey
+    type: location
+    name: Abbey
+    aliases: [Abby]
+    path: /locations/abbey
+    link: true
+    first_seen: '2024-10-17'
+    review: false
+    note: 'triage: accepted spelling variants'
+  - id: abbey-of-st-markovia
+    type: location
+    name: Abbey of St. Markovia
+    aliases: [Abbey in Krezk, Abbey of St. Marcovia, the Abbey]
+    path: /locations/abbey-of-st-markovia
+    link: true
+    first_seen: early-3-bones-of-st-markovia
+    review: false
+    note: 'triage: accepted spelling variants'
+  - id: amber-temple
+    type: location
+    name: Amber Temple
+    aliases: [the Temple]
+    path: /locations/amber-temple
+    link: true
+    first_seen: '2023-08-04'
+    review: false
+    note: 'triage: accepted spelling variants'
+  - id: araska
+    type: location
+    name: Araska
+    path: /locations/araska
+    link: true
+    first_seen: '2024-06-20'
+    review: true
+    note: discovery was unsure about this one
+  - id: arastock-stockyards
+    type: location
+    name: Arastock Stockyards
+    path: /locations/arastock-stockyards
+    link: true
+    first_seen: early-3-bones-of-st-markovia
+    review: false
+  - id: argynvostholt
+    type: location
+    name: Argynvostholt
+    aliases: [Argenvoltzholt, Argenvostholt, Argynvolst, Argynvolstholt, Argyvolstholt, Castle Argynvostholt, Argenvoltz,
+      Argynvoltz, Argynvolst's skull, Argynvost, Lord Argynvolst, Argynvolsholt, the Hold]
+    path: /locations/argynvostholt
+    link: true
+    first_seen: early-3-bones-of-st-markovia
+    review: true
+    note: "spelling variants proposed as aliases; proposed aliases: Argenvoltz, Argynvoltz; proposed aliases: Argynvolst's
+      skull, Argynvost, Lord Argynvolst; proposed aliases: Argynvolsholt, the Hold; different names joined: Argenvoltz, Argynvolst's
+      skull, Lord Argynvolst, the Hold"
+  - id: baba-lysagas-hut
+    type: location
+    name: Baba Lysaga's hut
+    aliases: [Baba’s Hut]
+    path: /locations/baba-lysagas-hut
+    link: true
+    first_seen: '2026-03-15'
+    review: false
+    note: 'triage: accepted spelling variants'
+  - id: baratok-tower
+    type: location
+    name: Baratok Tower
+    aliases: [tower on the lake, Varatok Tower]
+    path: /locations/baratok-tower
+    link: true
+    first_seen: early-3-bones-of-st-markovia
+    review: false
+    note: 'triage: accepted spelling variants'
+  - id: barons-mansion
+    type: location
+    name: Baron's Mansion
+    path: /locations/barons-mansion
+    link: true
+    first_seen: early-3-bones-of-st-markovia
+    review: false
+  - id: barovia
+    type: location
+    name: Barovia
+    aliases: [Berovia, Delmor, village of Barovia]
+    path: /locations/barovia
+    link: true
+    first_seen: '2022-11-06'
+    review: true
+    note: 'spelling variants proposed as aliases; different names joined: Delmor'
+  - id: blinskys-toy-shoppe
+    type: location
+    name: Blinsky's Toy Shoppe
+    path: /locations/blinskys-toy-shoppe
+    link: true
+    first_seen: '2025-05-22'
+    review: false
+  - id: blinskys-toys
+    type: location
+    name: Blinsky's Toys
+    aliases: [toy shop]
+    path: /locations/blinskys-toys
+    link: true
+    first_seen: early-1-a-fork-in-the-road
+    review: false
+    note: 'triage: accepted spelling variants'
+  - id: blood-on-the-vine-tavern
+    type: location
+    name: Blood on the Vine Tavern
+    aliases: [Blood of the Vine, Blood of the Vine Tavern]
+    path: /locations/blood-on-the-vine-tavern
+    link: true
+    first_seen: '2022-11-06'
+    review: false
+    note: 'triage: accepted spelling variants'
+  - id: blue-water-inn
+    type: location
+    name: Blue Water Inn
+    aliases: [Bluewater Inn, BW Inn]
+    path: /locations/blue-water-inn
+    link: true
+    first_seen: early-1-a-fork-in-the-road
+    review: true
+    note: spelling variants proposed as aliases; discovery was unsure about this one
+  - id: bone-mill
+    type: location
+    name: Bone Mill
+    path: /locations/bone-mill
+    link: true
+    first_seen: '2022-11-06'
+    review: false
+  - id: calimport
+    type: location
+    name: Calimport
+    path: /locations/calimport
+    link: true
+    first_seen: '2024-06-20'
+    review: false
+  - id: casimeres-dusk-elf-camp
+    type: location
+    name: Casimere's dusk elf camp
+    aliases: [dusk elf encampment]
+    path: /locations/casimeres-dusk-elf-camp
+    link: true
+    first_seen: early-3-bones-of-st-markovia
+    review: false
+    note: 'triage: accepted spelling variants'
+  - id: castle-ravenloft
+    type: location
+    name: Castle Ravenloft
+    aliases: [Ravenloft]
+    path: /locations/castle-ravenloft
+    link: true
+    first_seen: '2022-11-06'
+    review: false
+    note: 'triage: accepted spelling variants'
+  - id: catacombs-of-ravenloft
+    type: location
+    name: Catacombs of Ravenloft
+    path: /locations/catacombs-of-ravenloft
+    link: true
+    first_seen: '2026-10-06'
+    review: false
+  - id: chapel-of-featherstone
+    type: location
+    name: Chapel of Featherstone
+    path: /locations/chapel-of-featherstone
+    link: true
+    first_seen: '2024-08-08'
+    review: false
+  - id: church-of-the-morning-lord
+    type: location
+    name: Church of the Morning Lord
+    path: /locations/church-of-the-morning-lord
+    link: true
+    first_seen: '2024-11-26'
+    review: false
+  - id: circle-of-obelisks
+    type: location
+    name: Circle of obelisks
+    path: /locations/circle-of-obelisks
+    link: true
+    first_seen: '2026-03-15'
+    review: false
+  - id: daggerford
+    type: location
+    name: Daggerford
+    path: /locations/daggerford
+    link: true
+    first_seen: backstories
+    review: false
+    note: 'triage: merged daggarford (Daggarford); triage: accepted spelling variants'
+    aliases: [Daggarford]
+  - id: domains-of-dread
+    type: location
+    name: Domains of Dread
+    path: /locations/domains-of-dread
+    link: true
+    first_seen: '2025-08-21'
+    review: false
+  - id: donovichs-inn
+    type: location
+    name: Donovich's Inn
+    path: /locations/donovichs-inn
+    link: true
+    first_seen: '2024-11-04'
+    review: false
+  - id: everesca
+    type: location
+    name: Everesca
+    path: /locations/everesca
+    link: true
+    first_seen: '2024-07-04'
+    review: false
+  - id: fanes
+    type: location
+    name: Fanes
+    aliases: [the 3 Fanes]
+    path: /locations/fanes
+    link: true
+    first_seen: '2026-10-06'
+    review: true
+    note: 'spelling variants proposed as aliases; discovery was unsure about this one; triage: dropped generic aliases fane'
+  - id: forest-fane
+    type: location
+    name: Forest Fane
+    aliases: [Forest Shrine]
+    path: /locations/forest-fane
+    link: true
+    first_seen: '2025-06-26'
+    review: false
+    note: 'triage: accepted spelling variants'
+  - id: gates-of-barovia
+    type: location
+    name: Gates of Barovia
+    path: /locations/gates-of-barovia
+    link: true
+    first_seen: '2022-11-06'
+    review: false
+  - id: gulthias-tree
+    type: location
+    name: Gulthias Tree
+    aliases: [Gaulthis tree, Guthias tree]
+    path: /locations/gulthias-tree
+    link: true
+    first_seen: '2024-06-20'
+    review: false
+    note: 'triage: accepted spelling variants'
+  - id: hall-of-bones
+    type: location
+    name: Hall of Bones
+    path: /locations/hall-of-bones
+    link: true
+    first_seen: '2025-02-13'
+    review: false
+  - id: hall-of-questions
+    type: location
+    name: Hall of Questions
+    aliases: [House of Questions, Reclamation Center, Reformation Center]
+    path: /locations/hall-of-questions
+    link: true
+    first_seen: '2024-11-26'
+    review: true
+    note: 'spelling variants proposed as aliases; different names joined: Reclamation Center, Reformation Center'
+  - id: jenny-greenteeths-hut
+    type: location
+    name: Jenny Greenteeth's hut
+    path: /locations/jenny-greenteeths-hut
+    link: true
+    first_seen: '2025-07-31'
+    review: false
+  - id: kazans-study
+    type: location
+    name: Kazan's Study
+    aliases: []
+    path: /locations/kazans-study
+    link: true
+    first_seen: '2026-09-10'
+    review: false
+    note: 'triage: dropped generic aliases the study; triage: accepted spelling variants'
+  - id: krezk
+    type: location
+    name: Krezk
+    aliases: [Creshick, Kresck, Kreshick, Krezck, KrezK]
+    path: /locations/krezk
+    link: true
+    first_seen: early-1-a-fork-in-the-road
+    review: true
+    note: 'spelling variants proposed as aliases; different names joined: Creshick, Kresck, Kreshick'
+  - id: lake-baratok
+    type: location
+    name: Lake Baratok
+    aliases: [Baratok Mountains, Lake Baritok, Lake Barotok]
+    path: /locations/lake-baratok
+    link: true
+    first_seen: early-1-a-fork-in-the-road
+    review: false
+    note: 'triage: accepted spelling variants'
+  - id: lake-zarovich
+    type: location
+    name: Lake Zarovich
+    path: /locations/lake-zarovich
+    link: true
+    first_seen: '2023-08-04'
+    review: false
+    note: 'triage: merged lake-zorovich (Lake Zorovich); triage: accepted spelling variants'
+    aliases: [Lake Zorovich]
+  - id: marikovs-inn
+    type: location
+    name: Marikov's Inn
+    path: /locations/marikovs-inn
+    link: true
+    first_seen: '2025-04-17'
+    review: true
+    note: discovery was unsure about this one
+  - id: mount-baratok
+    type: location
+    name: Mount Baratok
+    aliases: [Bartok Mountains, Mt. Baratok]
+    path: /locations/mount-baratok
+    link: true
+    first_seen: '2025-04-17'
+    review: true
+    note: spelling variants proposed as aliases; discovery was unsure about this one
+  - id: mount-ghakis
+    type: location
+    name: Mount Ghakis
+    aliases: [Ghakis Mountains, Mont Gakis, Mont Ghakis, Mount Gakis, Mt Gaukis, Mt Ghakis, Mt. Ghakis]
+    path: /locations/mount-ghakis
+    link: true
+    first_seen: '2023-10-03'
+    review: false
+    note: 'triage: accepted spelling variants'
+  - id: nightmare-lands
+    type: location
+    name: Nightmare Lands
+    path: /locations/nightmare-lands
+    link: true
+    first_seen: '2025-08-21'
+    review: false
+  - id: old-wooden-mill
+    type: location
+    name: Old Wooden Mill
+    path: /locations/old-wooden-mill
+    link: true
+    first_seen: '2022-11-06'
+    review: false
+  - id: order-of-the-silver-dragon-guard-tower
+    type: location
+    name: Order of the Silver Dragon guard tower
+    path: /locations/order-of-the-silver-dragon-guard-tower
+    link: true
+    first_seen: '2026-02-05'
+    review: false
+  - id: orphanage
+    type: location
+    name: Orphanage
+    path: /locations/orphanage
+    link: true
+    first_seen: early-2-the-orphanage
+    review: false
+  - id: outrageous-outdoor-outfitters
+    type: location
+    name: Outrageous Outdoor Outfitters
+    path: /locations/outrageous-outdoor-outfitters
+    link: true
+    first_seen: '2023-11-07'
+    review: false
+  - id: pond-of-light
+    type: location
+    name: Pond of Light
+    aliases: []
+    path: /locations/pond-of-light
+    link: true
+    first_seen: '2024-11-04'
+    review: false
+    note: 'triage: dropped generic aliases the spring; triage: accepted spelling variants'
+  - id: raven-river-crossing
+    type: location
+    name: Raven River Crossing
+    aliases: [Raven River crossroads]
+    path: /locations/raven-river-crossing
+    link: true
+    first_seen: '2023-08-22'
+    review: false
+    note: 'triage: accepted spelling variants'
+  - id: ravenhill-crossing-chapel
+    type: location
+    name: Ravenhill Crossing Chapel
+    aliases: []
+    path: /locations/ravenhill-crossing-chapel
+    link: true
+    first_seen: '2025-07-31'
+    review: false
+    note: 'triage: dropped generic aliases the chapel; triage: accepted spelling variants'
+  - id: rictavios-tower
+    type: location
+    name: Rictavio's tower
+    aliases: [Von Richtenstein’s tower, wizard tower]
+    path: /locations/rictavios-tower
+    link: true
+    first_seen: '2025-06-26'
+    review: false
+    note: 'triage: accepted spelling variants'
+  - id: ruins-of-berez
+    type: location
+    name: Ruins of Berez
+    aliases: [Barez, Berez, Berez swamp, old Berez]
+    path: /locations/ruins-of-berez
+    link: true
+    first_seen: early-3-bones-of-st-markovia
+    review: false
+    note: 'triage: accepted spelling variants'
+  - id: seer-pool
+    type: location
+    name: Seer Pool
+    path: /locations/seer-pool
+    link: true
+    first_seen: '2022-11-06'
+    review: false
+  - id: silanka-pass
+    type: location
+    name: Silanka Pass
+    aliases: [(Silanka) Pass]
+    path: /locations/silanka-pass
+    link: true
+    first_seen: session-57
+    review: false
+    note: 'triage: accepted spelling variants'
+  - id: sonyas-general-store
+    type: location
+    name: Sonya's General Store
+    path: /locations/sonyas-general-store
+    link: true
+    first_seen: '2024-01-10'
+    review: false
+  - id: spring-of-the-white-sun
+    type: location
+    name: Spring of the White Sun
+    aliases: [Pool of Light, SotWS]
+    path: /locations/spring-of-the-white-sun
+    link: true
+    first_seen: '2024-01-10'
+    review: true
+    note: 'spelling variants proposed as aliases; different names joined: Pool of Light'
+  - id: st-androls-church
+    type: location
+    name: St. Androl's Church
+    aliases: [St Androls church]
+    path: /locations/st-androls-church
+    link: true
+    first_seen: early-2-the-orphanage
+    review: false
+    note: 'triage: accepted spelling variants'
+  - id: swamp-shrine
+    type: location
+    name: Swamp Shrine
+    path: /locations/swamp-shrine
+    link: true
+    first_seen: '2025-06-26'
+    review: false
+  - id: the-beacon
+    type: location
+    name: The Beacon
+    aliases: [beacon]
+    path: /locations/the-beacon
+    link: true
+    first_seen: '2026-04-23'
+    review: false
+    note: 'triage: accepted spelling variants'
+  - id: the-karen-tree
+    type: location
+    name: The Karen Tree
+    aliases: [The Caring Tree]
+    path: /locations/the-karen-tree
+    link: true
+    first_seen: session-58
+    review: false
+    note: 'triage: accepted spelling variants'
+  - id: torial
+    type: location
+    name: Torial
+    path: /locations/torial
+    link: true
+    first_seen: backstories
+    review: false
+  - id: valinov-mountains
+    type: location
+    name: Valinov Mountains
+    path: /locations/valinov-mountains
+    link: true
+    first_seen: '2025-02-13'
+    review: false
+  - id: vallaki
+    type: location
+    name: Vallaki
+    aliases: [Valaki, Valakian, Valeki, Valiki, Valliki, Vilaki, Villaki, Valikai]
+    path: /locations/vallaki
+    link: true
+    first_seen: '2022-11-06'
+    review: true
+    note: 'spelling variants proposed as aliases; proposed aliases: Valikai; different names joined: Valikai'
+  - id: vistani-camp
+    type: location
+    name: Vistani camp
+    aliases: [Vistani encampment]
+    path: /locations/vistani-camp
+    link: true
+    first_seen: '2022-11-06'
+    review: false
+    note: 'triage: accepted spelling variants'
+  - id: vostok-stockyards
+    type: location
+    name: Vostok Stockyards
+    path: /locations/vostok-stockyards
+    link: true
+    first_seen: '2025-04-17'
+    review: false
+  - id: werewolf-den
+    type: location
+    name: Werewolf den
+    aliases: [den of werewolves]
+    path: /locations/werewolf-den
+    link: true
+    first_seen: '2023-11-07'
+    review: false
+    note: 'triage: accepted spelling variants'
+  - id: wizards-of-wine
+    type: location
+    name: Wizards of Wine
+    aliases: [The Wizard's of Wine, Wizard of Wine]
+    path: /locations/wizards-of-wine
+    link: true
+    first_seen: backstories
+    review: false
+    note: 'triage: dropped generic aliases the winery, WOW, WoW; triage: accepted spelling variants'
+  - id: yesterhill
+    type: location
+    name: Yesterhill
+    aliases: [Yesterhills, Yester Hill]
+    path: /locations/yesterhill
+    link: true
+    first_seen: '2024-08-08'
+    review: false
+    note: 'triage: merged yester-hill (Yester Hill); triage: accepted spelling variants'
+  - id: adrian
+    type: npc
+    name: Adrian
+    path: /npcs/adrian
+    link: true
+    first_seen: '2024-06-20'
+    review: false
+  - id: aliza
+    type: npc
+    name: Aliza
+    path: /npcs/aliza
+    link: true
+    first_seen: '2022-11-06'
+    review: false
+  - id: alvir
+    type: npc
+    name: Alvir
+    path: /npcs/alvir
+    link: true
+    first_seen: '2025-11-20'
+    review: false
+  - id: amber-golem
+    type: npc
+    name: Amber Golem
+    aliases: []
+    path: /npcs/amber-golem
+    link: true
+    first_seen: '2026-09-10'
+    review: false
+    note: 'triage: dropped generic aliases Golem; triage: accepted spelling variants'
+  - id: amelia
+    type: npc
+    name: Amelia
+    path: /npcs/amelia
+    link: true
+    first_seen: '2023-10-03'
+    review: false
+  - id: anastasia
+    type: npc
+    name: Anastasia
+    aliases: [Anistrasia]
+    path: /npcs/anastasia
+    link: true
+    first_seen: '2025-02-13'
+    review: false
+    note: 'triage: accepted spelling variants'
+  - id: anna
+    type: npc
+    name: Anna
+    path: /npcs/anna
+    link: true
+    first_seen: '2024-01-10'
+    review: false
+  - id: arabel
+    type: npc
+    name: Arabel
+    path: /npcs/arabel
+    link: true
+    first_seen: backstories
+    review: true
+    note: 'type unclear: location, npc; similar name: arabelle'
+  - id: arabelle
+    type: npc
+    name: Arabelle
+    path: /npcs/arabelle
+    link: true
+    first_seen: '2022-11-06'
+    review: true
+    note: 'discovery was unsure about this one; similar name: arabel'
+  - id: arahja
+    type: npc
+    name: Arahja
+    path: /npcs/arahja
+    link: true
+    first_seen: '2022-11-06'
+    review: false
+  - id: aravell
+    type: npc
+    name: Aravell
+    path: /npcs/aravell
+    link: true
+    first_seen: '2023-08-04'
+    review: false
+  - id: arokakra
+    type: npc
+    name: Arokakra
+    path: /npcs/arokakra
+    link: true
+    first_seen: '2026-09-10'
+    review: true
+    note: discovery was unsure about this one
+  - id: arthund-borwin
+    type: npc
+    name: Arthund Borwin
+    aliases: [Arthend]
+    path: /npcs/arthund-borwin
+    link: true
+    first_seen: '2023-10-03'
+    review: false
+    note: 'triage: accepted spelling variants'
+  - id: ashton
+    type: npc
+    name: Ashton
+    path: /npcs/ashton
+    link: true
+    first_seen: '2025-02-13'
+    review: false
+  - id: azuth
+    type: npc
+    name: Azuth
+    path: /npcs/azuth
+    link: true
+    first_seen: '2026-10-06'
+    review: false
+  - id: baba-lysaga
+    type: npc
+    name: Baba-Lysaga
+    aliases: [Lysaga, Baba Lysaga, Madame Lysaga]
+    path: /npcs/baba-lysaga
+    link: true
+    first_seen: '2023-11-07'
+    review: true
+    note: 'spelling variants proposed as aliases; proposed aliases: Baba, Baba Lysaga, Madame Lysaga; similar name: baba-ysaga;
+      triage: dropped generic aliases the witch of Berez, Baba; different names joined: Madame Lysaga'
+  - id: baba-ysaga
+    type: npc
+    name: Baba Ysaga
+    aliases: [BabaYsaga, THE HAG]
+    path: /npcs/baba-ysaga
+    link: true
+    first_seen: '2024-06-20'
+    review: true
+    note: 'spelling variants proposed as aliases; similar name: baba-lysaga; different names joined: THE HAG'
+  - id: bahamut
+    type: npc
+    name: Bahamut
+    aliases: [Io]
+    path: /npcs/bahamut
+    link: true
+    first_seen: '2025-10-23'
+    review: true
+    note: 'spelling variants proposed as aliases; different names joined: Io'
+  - id: bahuul
+    type: npc
+    name: Bahuul
+    path: /npcs/bahuul
+    link: true
+    first_seen: '2026-10-06'
+    review: false
+  - id: bane
+    type: npc
+    name: Bane
+    path: /npcs/bane
+    link: true
+    first_seen: '2026-10-06'
+    review: false
+  - id: barbera
+    type: npc
+    name: Barbera
+    path: /npcs/barbera
+    link: true
+    first_seen: backstories
+    review: false
+  - id: baron-dimitri
+    type: npc
+    name: Baron Dimitri
+    aliases: [Baron Dmitri, Baron Krezkov, Dimitri, Dmitri, Dmitri Marikov]
+    path: /npcs/baron-dimitri
+    link: true
+    first_seen: '2023-11-07'
+    review: true
+    note: 'spelling variants proposed as aliases; proposed aliases: Dmitri Marikov; different names joined: Baron Krezkov'
+  - id: barry-juce
+    type: npc
+    name: Barry Juce
+    path: /npcs/barry-juce
+    link: true
+    first_seen: backstories
+    review: false
+  - id: barthend
+    type: npc
+    name: Barthend
+    path: /npcs/barthend
+    link: true
+    first_seen: '2025-06-12'
+    review: false
+  - id: blinsky
+    type: npc
+    name: Blinsky
+    aliases: [Blensky, Blinskey]
+    path: /npcs/blinsky
+    link: true
+    first_seen: '2022-11-06'
+    review: true
+    note: spelling variants proposed as aliases; discovery was unsure about this one
+  - id: bobal
+    type: npc
+    name: Bobal
+    path: /npcs/bobal
+    link: true
+    first_seen: backstories
+    review: false
+  - id: bolto
+    type: npc
+    name: Bolto
+    path: /npcs/bolto
+    link: true
+    first_seen: early-1-a-fork-in-the-road
+    review: false
+  - id: bonarda
+    type: npc
+    name: Bonarda
+    path: /npcs/bonarda
+    link: true
+    first_seen: backstories
+    review: false
+  - id: borpal
+    type: npc
+    name: Borpal
+    path: /npcs/borpal
+    link: true
+    first_seen: '2025-10-02'
+    review: false
+  - id: bran-marikov
+    type: npc
+    name: Bran Marikov
+    path: /npcs/bran-marikov
+    link: true
+    first_seen: '2025-10-23'
+    review: false
+  - id: bren
+    type: npc
+    name: Bren
+    path: /npcs/bren
+    link: true
+    first_seen: backstories
+    review: false
+  - id: brother-gregor
+    type: npc
+    name: Brother Gregor
+    path: /npcs/brother-gregor
+    link: true
+    first_seen: '2023-11-28'
+    review: false
+  - id: brother-lucas
+    type: npc
+    name: Brother Lucas
+    path: /npcs/brother-lucas
+    link: true
+    first_seen: '2023-09-05'
+    review: false
+  - id: burgermeister
+    type: npc
+    name: Burgermeister
+    aliases: [Berdermaster, Berg-man, Bergermeister, Burgermiester, Lady burgermeister]
+    path: /npcs/burgermeister
+    link: true
+    first_seen: early-3-bones-of-st-markovia
+    review: true
+    note: 'spelling variants proposed as aliases; triage: dropped generic aliases Meister; different names joined: Berdermaster,
+      Berg-man'
+  - id: camina
+    type: npc
+    name: Camina
+    path: /npcs/camina
+    link: true
+    first_seen: backstories
+    review: false
+  - id: captain-kador
+    type: npc
+    name: Captain Kador
+    path: /npcs/captain-kador
+    link: true
+    first_seen: backstories
+    review: false
+  - id: casimere
+    type: npc
+    name: Casimere
+    aliases: [Cas, Casamere, Casamir, Cashimere, Cashmere, Casimer, Casimier]
+    path: /npcs/casimere
+    link: true
+    first_seen: early-3-bones-of-st-markovia
+    review: true
+    note: 'spelling variants proposed as aliases; type unclear: npc, pc; different names joined: Cas, Casamir'
+  - id: cedric
+    type: npc
+    name: Cedric
+    path: /npcs/cedric
+    link: true
+    first_seen: early-2-the-orphanage
+    review: false
+  - id: chrisjen
+    type: npc
+    name: Chrisjen
+    path: /npcs/chrisjen
+    link: true
+    first_seen: backstories
+    review: false
+  - id: claudia-bleasco
+    type: npc
+    name: Claudia Bleasco
+    aliases: [Claudia, Claudia Belasco]
+    path: /npcs/claudia-bleasco
+    link: true
+    first_seen: early-2-the-orphanage
+    review: false
+    note: 'triage: accepted spelling variants'
+  - id: claudieu
+    type: npc
+    name: Claudieu
+    path: /npcs/claudieu
+    link: true
+    first_seen: '2024-06-20'
+    review: false
+  - id: clovis
+    type: npc
+    name: Clovis
+    path: /npcs/clovis
+    link: true
+    first_seen: '2025-06-26'
+    review: false
+  - id: colonel-tiasha
+    type: npc
+    name: Colonel Tiasha
+    aliases: [Col. Tiasha]
+    path: /npcs/colonel-tiasha
+    link: true
+    first_seen: backstories
+    review: false
+    note: 'triage: accepted spelling variants'
+  - id: commander-vladimir-hornguard
+    type: npc
+    name: Commander Vladimir Hornguard
+    aliases: [Vladimir]
+    path: /npcs/commander-vladimir-hornguard
+    link: true
+    first_seen: '2025-06-12'
+    review: false
+    note: 'triage: accepted spelling variants'
+  - id: corvus
+    type: npc
+    name: Corvus
+    path: /npcs/corvus
+    link: true
+    first_seen: '2025-06-26'
+    review: false
+  - id: curiel
+    type: npc
+    name: Curiel
+    path: /npcs/curiel
+    link: true
+    first_seen: '2024-03-28'
+    review: false
+  - id: cyrus
+    type: npc
+    name: Cyrus
+    path: /npcs/cyrus
+    link: true
+    first_seen: '2024-01-10'
+    review: false
+  - id: dahd
+    type: npc
+    name: Dahd
+    aliases: [Daug, Doug]
+    path: /npcs/dahd
+    link: true
+    first_seen: '2024-06-20'
+    review: true
+    note: 'spelling variants proposed as aliases; different names joined: Daug, Doug'
+  - id: damian
+    type: npc
+    name: Damian
+    aliases: [Davian]
+    path: /npcs/damian
+    link: true
+    first_seen: early-1-a-fork-in-the-road
+    review: false
+    note: 'triage: accepted spelling variants'
+  - id: danica
+    type: npc
+    name: Danica
+    aliases: [Donnica]
+    path: /npcs/danica
+    link: true
+    first_seen: '2024-06-20'
+    review: false
+    note: 'triage: accepted spelling variants'
+  - id: danika
+    type: npc
+    name: Danika
+    path: /npcs/danika
+    link: true
+    first_seen: early-1-a-fork-in-the-road
+    review: false
+  - id: danovich
+    type: npc
+    name: Danovich
+    path: /npcs/danovich
+    link: true
+    first_seen: '2024-02-15'
+    review: true
+    note: 'similar name: donovich'
+  - id: davian-markov
+    type: npc
+    name: Davian Markov
+    path: /npcs/davian-markov
+    link: true
+    first_seen: '2024-08-08'
+    review: false
+  - id: dhoro
+    type: npc
+    name: Dhoro
+    path: /npcs/dhoro
+    link: true
+    first_seen: '2024-06-20'
+    review: false
+  - id: diveel-nar
+    type: npc
+    name: Diveel-Nar
+    path: /npcs/diveel-nar
+    link: true
+    first_seen: '2025-11-20'
+    review: false
+  - id: dolan-nisakoff
+    type: npc
+    name: Dolan Nisakoff
+    path: /npcs/dolan-nisakoff
+    link: true
+    first_seen: '2022-11-06'
+    review: false
+  - id: donavan
+    type: npc
+    name: Donavan
+    aliases: [Donovan]
+    path: /npcs/donavan
+    link: true
+    first_seen: '2024-06-20'
+    review: false
+    note: 'triage: accepted spelling variants'
+  - id: donovich
+    type: npc
+    name: Donovich
+    path: /npcs/donovich
+    link: true
+    first_seen: '2024-05-28'
+    review: true
+    note: 'similar name: danovich'
+  - id: dory
+    type: npc
+    name: Dory
+    path: /npcs/dory
+    link: true
+    first_seen: '2022-11-06'
+    review: false
+  - id: earnst-leddach
+    type: npc
+    name: Earnst Leddach
+    path: /npcs/earnst-leddach
+    link: true
+    first_seen: early-3-bones-of-st-markovia
+    review: false
+  - id: elrick
+    type: npc
+    name: Elrick
+    path: /npcs/elrick
+    link: true
+    first_seen: '2024-06-20'
+    review: false
+  - id: elvir
+    type: npc
+    name: Elvir
+    path: /npcs/elvir
+    link: true
+    first_seen: '2024-06-20'
+    review: false
+  - id: emil
+    type: npc
+    name: Emil
+    path: /npcs/emil
+    link: true
+    first_seen: '2024-02-22'
+    review: false
+  - id: erasmus
+    type: npc
+    name: Erasmus
+    path: /npcs/erasmus
+    link: true
+    first_seen: '2023-08-22'
+    review: false
+  - id: eric-norenthall
+    type: npc
+    name: Eric Norenthall
+    path: /npcs/eric-norenthall
+    link: true
+    first_seen: '2023-10-03'
+    review: false
+  - id: erwin
+    type: npc
+    name: Erwin
+    aliases: [Irwin, Irwin Molikov]
+    path: /npcs/erwin
+    link: true
+    first_seen: early-1-a-fork-in-the-road
+    review: false
+    note: 'triage: accepted spelling variants'
+  - id: escher
+    type: npc
+    name: Escher
+    aliases: [Eren von Schmeren, Escher Von Dresher]
+    path: /npcs/escher
+    link: true
+    first_seen: '2024-11-04'
+    review: true
+    note: 'spelling variants proposed as aliases; different names joined: Eren von Schmeren'
+  - id: father-donavich
+    type: npc
+    name: Father Donavich
+    path: /npcs/father-donavich
+    link: true
+    first_seen: '2022-11-06'
+    review: false
+  - id: father-lucien
+    type: npc
+    name: Father Lucien
+    aliases: [Father Lucian]
+    path: /npcs/father-lucien
+    link: true
+    first_seen: early-2-the-orphanage
+    review: false
+    note: 'triage: accepted spelling variants'
+  - id: felix
+    type: npc
+    name: Felix
+    path: /npcs/felix
+    link: true
+    first_seen: early-2-the-orphanage
+    review: false
+  - id: garry
+    type: npc
+    name: Garry
+    path: /npcs/garry
+    link: true
+    first_seen: '2025-10-02'
+    review: false
+  - id: georgio
+    type: npc
+    name: Georgio
+    path: /npcs/georgio
+    link: true
+    first_seen: '2022-11-06'
+    review: false
+  - id: gurov-planski
+    type: npc
+    name: Gurov Planski
+    path: /npcs/gurov-planski
+    link: true
+    first_seen: '2025-05-22'
+    review: false
+  - id: heinrich-vandervoot
+    type: npc
+    name: Heinrich Vandervoot
+    aliases: [Heinrich]
+    path: /npcs/heinrich-vandervoot
+    link: true
+    first_seen: early-3-bones-of-st-markovia
+    review: false
+    note: 'triage: accepted spelling variants'
+  - id: i-p-blood
+    type: npc
+    name: I.P. Blood
+    path: /npcs/i-p-blood
+    link: true
+    first_seen: '2024-09-03'
+    review: false
+  - id: ilia
+    type: npc
+    name: Ilia
+    path: /npcs/ilia
+    link: true
+    first_seen: '2024-05-09'
+    review: false
+  - id: irabel
+    type: npc
+    name: Irabel
+    path: /npcs/irabel
+    link: true
+    first_seen: '2022-11-06'
+    review: true
+    note: discovery was unsure about this one
+  - id: ireena
+    type: npc
+    name: Ireena
+    aliases: [ireena, Irena]
+    path: /npcs/ireena
+    link: true
+    first_seen: '2022-11-06'
+    review: false
+    note: 'triage: accepted spelling variants'
+  - id: ismark
+    type: npc
+    name: Ismark
+    path: /npcs/ismark
+    link: true
+    first_seen: '2022-11-06'
+    review: false
+  - id: ithuriel
+    type: npc
+    name: Ithuriel
+    aliases: [Abbot, Abbott, the Abbot]
+    path: /npcs/ithuriel
+    link: true
+    first_seen: '2024-01-10'
+    review: true
+    note: 'spelling variants proposed as aliases; different names joined: Abbot, Abbott, the Abbot'
+  - id: izek
+    type: npc
+    name: Izek
+    aliases: [Isaac, Ischick, Ishick, Itzek, Izeck, Sir Gay Izek]
+    path: /npcs/izek
+    link: true
+    first_seen: early-3-bones-of-st-markovia
+    review: true
+    note: 'spelling variants proposed as aliases; type unclear: npc, pc; different names joined: Isaac, Ischick, Ishick'
+  - id: jenny-greenteeth
+    type: npc
+    name: Jenny Greenteeth
+    aliases: [Green Witch, Jenny, Jenny G, JG]
+    path: /npcs/jenny-greenteeth
+    link: true
+    first_seen: early-3-bones-of-st-markovia
+    review: true
+    note: 'spelling variants proposed as aliases; different names joined: Green Witch'
+  - id: kala
+    type: npc
+    name: Kala
+    path: /npcs/kala
+    link: true
+    first_seen: '2024-01-10'
+    review: false
+  - id: kavan
+    type: npc
+    name: Kavan
+    aliases: [Kavan the Blood Drinker]
+    path: /npcs/kavan
+    link: true
+    first_seen: '2024-06-20'
+    review: false
+    note: 'triage: accepted spelling variants'
+  - id: kazan
+    type: npc
+    name: Kazan
+    aliases: [kazan]
+    path: /npcs/kazan
+    link: true
+    first_seen: '2026-09-10'
+    review: false
+    note: 'triage: accepted spelling variants'
+  - id: keela-wintersbane
+    type: npc
+    name: Keela Wintersbane
+    path: /npcs/keela-wintersbane
+    link: true
+    first_seen: '2025-05-22'
+    review: false
+  - id: khirad
+    type: npc
+    name: Khirad
+    aliases: [Kirahd, Kirahs]
+    path: /npcs/khirad
+    link: true
+    first_seen: early-3-bones-of-st-markovia
+    review: true
+    note: 'spelling variants proposed as aliases; proposed aliases: Kirahs; different names joined: Kirahs'
+  - id: kloven
+    type: npc
+    name: Kloven
+    path: /npcs/kloven
+    link: true
+    first_seen: '2024-01-10'
+    review: false
+  - id: lady-watcher
+    type: npc
+    name: Lady Watcher
+    aliases: [Fiona Watcher, L. Watcher, Lady Fiona Watcher, LW, Watcher Madame]
+    path: /npcs/lady-watcher
+    link: true
+    first_seen: early-3-bones-of-st-markovia
+    review: false
+    note: 'triage: accepted spelling variants'
+  - id: laslo
+    type: npc
+    name: Laslo
+    path: /npcs/laslo
+    link: true
+    first_seen: '2023-11-28'
+    review: false
+  - id: lavar
+    type: npc
+    name: Lavar
+    path: /npcs/lavar
+    link: true
+    first_seen: '2024-02-15'
+    review: false
+  - id: lebron
+    type: npc
+    name: LeBron
+    path: /npcs/lebron
+    link: true
+    first_seen: '2026-07-02'
+    review: false
+  - id: lord-argynvost
+    type: npc
+    name: Lord Argynvost
+    path: /npcs/lord-argynvost
+    link: true
+    first_seen: backstories
+    review: false
+  - id: lord-barov
+    type: npc
+    name: Lord Barov
+    aliases: [King Barov, Barov]
+    path: /npcs/lord-barov
+    link: true
+    first_seen: early-3-bones-of-st-markovia
+    review: false
+    note: 'triage: accepted spelling variants'
+  - id: ludmilla
+    type: npc
+    name: Ludmilla
+    aliases: [Lou Mille, Ludmila]
+    path: /npcs/ludmilla
+    link: true
+    first_seen: early-3-bones-of-st-markovia
+    review: true
+    note: 'spelling variants proposed as aliases; different names joined: Lou Mille'
+  - id: lukis
+    type: npc
+    name: Lukis
+    path: /npcs/lukis
+    link: true
+    first_seen: early-1-a-fork-in-the-road
+    review: false
+  - id: luvash
+    type: npc
+    name: Luvash
+    path: /npcs/luvash
+    link: true
+    first_seen: '2026-11-19'
+    review: false
+  - id: luvosh
+    type: npc
+    name: Luvosh
+    path: /npcs/luvosh
+    link: true
+    first_seen: '2023-08-04'
+    review: false
+  - id: lydia
+    type: npc
+    name: Lydia
+    aliases: [Baroness of Valeki]
+    path: /npcs/lydia
+    link: true
+    first_seen: early-2-the-orphanage
+    review: true
+    note: 'spelling variants proposed as aliases; different names joined: Baroness of Valeki'
+  - id: madame-eva
+    type: npc
+    name: Madame Eva
+    path: /npcs/madame-eva
+    link: true
+    first_seen: '2022-11-06'
+    review: false
+  - id: malakai
+    type: npc
+    name: Malakai
+    path: /npcs/malakai
+    link: true
+    first_seen: '2025-04-01'
+    review: false
+  - id: marina
+    type: npc
+    name: Marina
+    aliases: [Marina/Ireena]
+    path: /npcs/marina
+    link: true
+    first_seen: '2023-11-28'
+    review: true
+    note: 'spelling variants proposed as aliases; different names joined: Marina/Ireena'
+  - id: mayor-sucksalot
+    type: npc
+    name: Mayor Sucksalot
+    path: /npcs/mayor-sucksalot
+    link: true
+    first_seen: '2025-11-20'
+    review: false
+  - id: mike-hunt
+    type: npc
+    name: Mike Hunt
+    path: /npcs/mike-hunt
+    link: true
+    first_seen: '2026-03-15'
+    review: false
+  - id: milar
+    type: npc
+    name: Milar
+    path: /npcs/milar
+    link: true
+    first_seen: '2025-04-01'
+    review: false
+  - id: milosh
+    type: npc
+    name: Milosh
+    path: /npcs/milosh
+    link: true
+    first_seen: early-2-the-orphanage
+    review: false
+  - id: mirial
+    type: npc
+    name: Mirial
+    aliases: [Raven Man]
+    path: /npcs/mirial
+    link: true
+    first_seen: '2024-02-08'
+    review: true
+    note: 'spelling variants proposed as aliases; different names joined: Raven Man'
+  - id: moe
+    type: npc
+    name: Moe
+    path: /npcs/moe
+    link: true
+    first_seen: '2025-10-02'
+    review: false
+  - id: mordekainan
+    type: npc
+    name: Mordekainan
+    path: /npcs/mordekainan
+    link: true
+    first_seen: '2026-01-08'
+    review: true
+    note: 'similar name: mordenkainen'
+  - id: mordenkainen
+    type: npc
+    name: Mordenkainen
+    aliases: [Mord]
+    path: /npcs/mordenkainen
+    link: true
+    first_seen: '2025-04-17'
+    review: true
+    note: 'spelling variants proposed as aliases; similar name: mordekainan; different names joined: Mord'
+  - id: morgoth-the-decayer
+    type: npc
+    name: Morgoth the Decayer
+    aliases: [The Decayer]
+    path: /npcs/morgoth-the-decayer
+    link: true
+    first_seen: '2024-07-11'
+    review: false
+    note: 'triage: accepted spelling variants'
+  - id: morning-lord
+    type: npc
+    name: Morning Lord
+    path: /npcs/morning-lord
+    link: true
+    first_seen: '2024-01-10'
+    review: false
+  - id: muriel
+    type: npc
+    name: Muriel
+    aliases: [Amerial, Merial, Mureil]
+    path: /npcs/muriel
+    link: true
+    first_seen: '2024-06-20'
+    review: true
+    note: 'spelling variants proposed as aliases; discovery was unsure about this one; different names joined: Amerial, Merial'
+  - id: murkul
+    type: npc
+    name: Murkul
+    aliases: [Mirkuul, Mikuul]
+    path: /npcs/murkul
+    link: true
+    first_seen: '2025-04-01'
+    review: true
+    note: 'spelling variants proposed as aliases; proposed aliases: Mikuul; different names joined: Mikuul'
+  - id: muvash
+    type: npc
+    name: Muvash
+    path: /npcs/muvash
+    link: true
+    first_seen: '2022-11-06'
+    review: false
+  - id: patrina
+    type: npc
+    name: Patrina
+    aliases: [Partina]
+    path: /npcs/patrina
+    link: true
+    first_seen: '2023-08-04'
+    review: false
+    note: 'triage: accepted spelling variants'
+  - id: patty
+    type: npc
+    name: Patty
+    aliases: [Patti, Selma, Simpson Sisters]
+    path: /npcs/patty
+    link: true
+    first_seen: '2024-09-12'
+    review: true
+    note: 'spelling variants proposed as aliases; different names joined: Selma, Simpson Sisters'
+  - id: pitwick
+    type: npc
+    name: PitWick
+    aliases: [Pitwick, PW, Pickwick, PitWik]
+    path: /npcs/pitwick
+    link: true
+    first_seen: '2023-08-04'
+    review: false
+    note: 'triage: accepted spelling variants'
+  - id: practical-meadow
+    type: npc
+    name: Practical Meadow
+    aliases: [Meadow]
+    path: /npcs/practical-meadow
+    link: true
+    first_seen: '2024-11-26'
+    review: false
+    note: 'triage: accepted spelling variants'
+  - id: practical-moss
+    type: npc
+    name: Practical Moss
+    aliases: [Moss]
+    path: /npcs/practical-moss
+    link: true
+    first_seen: '2024-11-26'
+    review: false
+    note: 'triage: accepted spelling variants'
+  - id: practical-onyx
+    type: npc
+    name: Practical Onyx
+    aliases: [Onx, Onyx]
+    path: /npcs/practical-onyx
+    link: true
+    first_seen: '2024-11-26'
+    review: false
+    note: 'triage: accepted spelling variants'
+  - id: queen-renavia-von-royen
+    type: npc
+    name: Queen Renavia von Royen
+    path: /npcs/queen-renavia-von-royen
+    link: true
+    first_seen: '2023-07-13'
+    review: false
+  - id: ricky-bobby
+    type: npc
+    name: Ricky Bobby
+    aliases: [RB, Ricki Bobbi, Ricki Bobby, Ricky Bobbi, Rikki, Rikki Bobbi, Rikki Bobby, Ricki, Riki Bobbi]
+    path: /npcs/ricky-bobby
+    link: true
+    first_seen: '2024-02-15'
+    review: true
+    note: 'proposed aliases: RB, Ricki Bobbi, Ricki Bobby, Ricky Bobbi, Rikki, Rikki Bobbi, Rikki Bobby; proposed aliases:
+      Ricki, Riki Bobbi; different names joined: Rikki'
+  - id: rictavio
+    type: npc
+    name: Rictavio
+    aliases: [Ratavio, Richtenstein, Ricktavio, Riki Tiki, Riki Tiki Tavi, RikiTikiTavi, Van Halen, Van Helsing, Von 
+          Richten, Von Richtenstein, Von Rictenstein, Van Blunderbutt, Vanrickerheimer]
+    path: /npcs/rictavio
+    link: true
+    first_seen: early-3-bones-of-st-markovia
+    review: true
+    note: 'spelling variants proposed as aliases; proposed aliases: Van Blunderbutt, Vanrickerheimer; different names joined:
+      Richtenstein, Riki Tiki, Riki Tiki Tavi, RikiTikiTavi, Van Halen, Van Helsing, Von Richten, Von Richtenstein, Von Rictenstein,
+      Van Blunderbutt, Vanrickerheimer'
+  - id: rihaden
+    type: npc
+    name: Rihaden
+    path: /npcs/rihaden
+    link: true
+    first_seen: '2023-08-22'
+    review: true
+    note: 'similar name: rihadin'
+  - id: rihadin
+    type: npc
+    name: Rihadin
+    path: /npcs/rihadin
+    link: true
+    first_seen: '2024-11-04'
+    review: true
+    note: 'similar name: rihaden'
+  - id: rodderick
+    type: npc
+    name: Rodderick
+    path: /npcs/rodderick
+    link: true
+    first_seen: backstories
+    review: false
+    note: 'triage: merged roderick (Roderick); triage: accepted spelling variants'
+    aliases: [Roderick]
+  - id: rosana
+    type: npc
+    name: Rosana
+    path: /npcs/rosana
+    link: true
+    first_seen: '2024-08-08'
+    review: false
+  - id: sergei
+    type: npc
+    name: Sergei
+    aliases: [Sergei Von Zarovich]
+    path: /npcs/sergei
+    link: true
+    first_seen: '2023-10-11'
+    review: true
+    note: 'discovery was unsure about this one; proposed aliases: Sergei Von Zarovich'
+  - id: sir-dameon-hargrow
+    type: npc
+    name: Sir Dameon Hargrow
+    aliases: [Dameon, Damon, Sir Daemon Hargrowe]
+    path: /npcs/sir-dameon-hargrow
+    link: true
+    first_seen: '2023-10-03'
+    review: false
+    note: 'triage: merged sir-daemon-hargrowe (Sir Daemon Hargrowe); triage: accepted spelling variants'
+  - id: sir-godfrey
+    type: npc
+    name: Sir Godfrey
+    aliases: [Godfrey, Sir Godfry]
+    path: /npcs/sir-godfrey
+    link: true
+    first_seen: '2025-10-23'
+    review: false
+    note: 'triage: merged sir-godfry (Sir Godfry); triage: accepted spelling variants'
+  - id: sir-robin-terry
+    type: npc
+    name: Sir Robin Terry
+    path: /npcs/sir-robin-terry
+    link: true
+    first_seen: '2023-10-03'
+    review: false
+  - id: soltzger
+    type: npc
+    name: Soltzger
+    aliases: [Soltzgar]
+    path: /npcs/soltzger
+    link: true
+    first_seen: '2025-05-22'
+    review: false
+    note: 'triage: accepted spelling variants'
+  - id: sonya
+    type: npc
+    name: Sonya
+    path: /npcs/sonya
+    link: true
+    first_seen: '2024-01-10'
+    review: false
+  - id: st-markovia
+    type: npc
+    name: St. Markovia
+    aliases: [Markovia, St. Marcovia]
+    path: /npcs/st-markovia
+    link: true
+    first_seen: early-3-bones-of-st-markovia
+    review: false
+    note: 'triage: accepted spelling variants'
+  - id: stanimir-kale
+    type: npc
+    name: Stanimir Kale
+    aliases: [Stanimer, Stanimer Kale]
+    path: /npcs/stanimir-kale
+    link: true
+    first_seen: '2022-11-06'
+    review: false
+    note: 'triage: accepted spelling variants'
+  - id: stella
+    type: npc
+    name: Stella
+    path: /npcs/stella
+    link: true
+    first_seen: early-3-bones-of-st-markovia
+    review: false
+  - id: stephana
+    type: npc
+    name: Stephana
+    path: /npcs/stephana
+    link: true
+    first_seen: '2024-06-20'
+    review: false
+  - id: strahd
+    type: npc
+    name: Strahd
+    aliases: [Count Strahd, Count Strahd Von Zorovitch, El Strahdo, little Strahd, Lord of the Land, Lord Strahd, Pinche
+          Strahd, Srahd, Stahd, Strad, Strahd Von Zarovich]
+    path: /npcs/strahd
+    link: true
+    first_seen: '2022-11-06'
+    review: true
+    note: 'spelling variants proposed as aliases; triage: dropped generic aliases lord of the land; different names joined:
+      Lord of the Land'
+  - id: svrogh
+    type: npc
+    name: Svrogh
+    path: /npcs/svrogh
+    link: true
+    first_seen: '2024-08-08'
+    review: false
+  - id: swick
+    type: npc
+    name: Swick
+    aliases: [Sniverblen]
+    path: /npcs/swick
+    link: true
+    first_seen: '2022-11-06'
+    review: true
+    note: 'spelling variants proposed as aliases; different names joined: Sniverblen'
+  - id: sylvanus
+    type: npc
+    name: Sylvanus
+    path: /npcs/sylvanus
+    link: true
+    first_seen: '2026-07-30'
+    review: false
+  - id: szoldar
+    type: npc
+    name: Szoldar
+    aliases: [Szoldar-boi]
+    path: /npcs/szoldar
+    link: true
+    first_seen: early-1-a-fork-in-the-road
+    review: false
+    note: 'triage: accepted spelling variants'
+  - id: taharac
+    type: npc
+    name: Taharac
+    path: /npcs/taharac
+    link: true
+    first_seen: '2025-12-21'
+    review: false
+  - id: talor
+    type: npc
+    name: Talor
+    path: /npcs/talor
+    link: true
+    first_seen: '2025-04-01'
+    review: false
+  - id: tatiana
+    type: npc
+    name: Tatiana
+    aliases: [Tati, Tatianna]
+    path: /npcs/tatiana
+    link: true
+    first_seen: '2023-11-28'
+    review: true
+    note: 'spelling variants proposed as aliases; different names joined: Tati'
+  - id: tatyana-federova
+    type: npc
+    name: Tatyana Federova
+    path: /npcs/tatyana-federova
+    link: true
+    first_seen: '2023-08-22'
+    review: false
+  - id: thalia
+    type: npc
+    name: Thalia
+    path: /npcs/thalia
+    link: true
+    first_seen: '2025-06-12'
+    review: false
+    note: 'triage: merged talia (Talia); triage: accepted spelling variants'
+    aliases: [Talia]
+  - id: the-roc
+    type: npc
+    name: The Roc
+    aliases: [Roc]
+    path: /npcs/the-roc
+    link: true
+    first_seen: '2026-02-22'
+    review: false
+    note: 'triage: accepted spelling variants'
+  - id: valentia
+    type: npc
+    name: Valentia
+    aliases: [Polenta, Valenta, Volenta, Volenta Polenta]
+    path: /npcs/valentia
+    link: true
+    first_seen: '2024-08-08'
+    review: true
+    note: 'spelling variants proposed as aliases; discovery was unsure about this one; different names joined: Polenta'
+  - id: vampyr
+    type: npc
+    name: Vampyr
+    path: /npcs/vampyr
+    link: true
+    first_seen: '2023-09-19'
+    review: false
+  - id: van-richten
+    type: npc
+    name: Van Richten
+    aliases: [Van Rickten]
+    path: /npcs/van-richten
+    link: true
+    first_seen: '2024-02-15'
+    review: false
+    note: 'triage: accepted spelling variants'
+  - id: vargas-vilakovich
+    type: npc
+    name: Vargas Vilakovich
+    aliases: [Baron von Toodersnoodle, the Baron, Vargas Vilochovich]
+    path: /npcs/vargas-vilakovich
+    link: true
+    first_seen: early-1-a-fork-in-the-road
+    review: true
+    note: 'spelling variants proposed as aliases; proposed aliases: Vargas Vilochovich; different names joined: Baron von
+      Toodersnoodle, the Baron'
+  - id: vasilika
+    type: npc
+    name: Vasilika
+    path: /npcs/vasilika
+    link: true
+    first_seen: '2025-07-31'
+    review: false
+    note: 'triage: merged vasilka (Vasilka); triage: accepted spelling variants'
+    aliases: [Vasilka, Vasillka]
+  - id: vaughn-the-evasive
+    type: npc
+    name: Vaughn the Evasive
+    path: /npcs/vaughn-the-evasive
+    link: true
+    first_seen: '2024-07-11'
+    review: false
+  - id: victor
+    type: npc
+    name: Victor
+    path: /npcs/victor
+    link: true
+    first_seen: early-3-bones-of-st-markovia
+    review: false
+  - id: viggo
+    type: npc
+    name: Viggo
+    path: /npcs/viggo
+    link: true
+    first_seen: '2025-11-20'
+    review: false
+  - id: vitus
+    type: npc
+    name: Vitus
+    path: /npcs/vitus
+    link: true
+    first_seen: '2025-05-22'
+    review: false
+  - id: vladimir-hornguard
+    type: npc
+    name: Vladimir Hornguard
+    path: /npcs/vladimir-hornguard
+    link: true
+    first_seen: backstories
+    review: false
+  - id: vladmir
+    type: npc
+    name: Vladmir
+    path: /npcs/vladmir
+    link: true
+    first_seen: '2023-10-03'
+    review: false
+  - id: wintersplinter
+    type: npc
+    name: Wintersplinter
+    aliases: [Winter Splinter]
+    path: /npcs/wintersplinter
+    link: true
+    first_seen: '2024-07-11'
+    review: true
+    note: spelling variants proposed as aliases; discovery was unsure about this one
+  - id: yahn
+    type: npc
+    name: Yahn
+    path: /npcs/yahn
+    link: true
+    first_seen: '2023-08-22'
+    review: false
+  - id: yango
+    type: npc
+    name: Yango
+    path: /npcs/yango
+    link: true
+    first_seen: '2023-08-04'
+    review: false
+  - id: yelena
+    type: npc
+    name: Yelena
+    path: /npcs/yelena
+    link: true
+    first_seen: '2025-04-17'
+    review: false
+  - id: yevgeni
+    type: npc
+    name: Yevgeni
+    aliases: [Yevgeny]
+    path: /npcs/yevgeni
+    link: true
+    first_seen: early-1-a-fork-in-the-road
+    review: false
+    note: 'triage: accepted spelling variants'
+  - id: yezka
+    type: npc
+    name: Yezka
+    path: /npcs/yezka
+    link: true
+    first_seen: early-3-bones-of-st-markovia
+    review: false
+  - id: yolanda
+    type: npc
+    name: Yolanda
+    path: /npcs/yolanda
+    link: true
+    first_seen: '2025-11-20'
+    review: false
+  - id: yvgeny
+    type: npc
+    name: Yvgeny
+    path: /npcs/yvgeny
+    link: true
+    first_seen: '2025-05-22'
+    review: false
+  - id: zahuun
+    type: npc
+    name: Zahuun
+    aliases: [Corpse Star, The Corpse Star]
+    path: /npcs/zahuun
+    link: true
+    first_seen: '2026-10-06'
+    review: true
+    note: 'spelling variants proposed as aliases; different names joined: Corpse Star, The Corpse Star'
+  - id: zrinhalla
+    type: npc
+    name: Zrinhalla
+    aliases: []
+    path: /npcs/zrinhalla
+    link: true
+    first_seen: '2024-02-15'
+    review: false
+    note: 'triage: dropped generic aliases the dark wind; triage: accepted spelling variants'
+  - id: belat
+    type: pc
+    name: Belat
+    path: /pcs/belat
+    link: true
+    first_seen: '2022-11-06'
+    review: false
+  - id: gunny
+    type: pc
+    name: Gunny
+    aliases: [Ginny, Gung Ho Gunny, Gunny the Wolf, Gunster, Mara, Wolf Gunny]
+    path: /pcs/gunny
+    link: true
+    first_seen: '2022-11-06'
+    review: true
+    note: 'spelling variants proposed as aliases; different names joined: Gunster, Mara'
+  - id: knick
+    type: pc
+    name: Knick
+    aliases: [Knic, Knick-Knac, Nac, Nick]
+    path: /pcs/knick
+    link: true
+    first_seen: '2022-11-06'
+    review: true
+    note: 'spelling variants proposed as aliases; triage: dropped generic aliases Kick, Knock; different names joined: Knick-Knac,
+      Nac'
+  - id: paul
+    type: pc
+    name: Paul
+    aliases: [Paul Featherstone]
+    path: /pcs/paul
+    link: true
+    first_seen: '2022-11-06'
+    review: false
+    note: 'triage: accepted spelling variants'
