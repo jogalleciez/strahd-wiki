@@ -7,8 +7,8 @@ Run on 2026-12-07 against Quartz v5.5.0 (Node 24.22, npm 11.19) and the live log
 | 1 | Does `export?format=zip` work without signing in? | **Yes.** HTTP 200, `application/zip`, 43.5 MB, 18 s. One HTML file (`TheYangonatorsvs.Strahd.html`) plus 49 images under `images/`. `export?format=txt` also works: 386 KB, 17 s, UTF-8 with BOM and CRLF. |
 | 2 | Do extensionless `/npcs/x` links and image links resolve with the default shortest mode? | **Yes.** `[Knick](/npcs/knick)` renders as an internal link with backlinks on the target. `![map](/assets/sessions/<id>/test.png)` is copied to `public/` and rendered. |
 | 3 | Does Obsidian follow the same links? | **Jacob to check by hand** (open `content/` as a vault). Quartz side is confirmed. |
-| 4 | Does an `aliases` entry produce a working redirect? | **Yes, but at the site root.** `aliases: [Nac]` on `npcs/knick.md` emits `/nac`, not `/npcs/nac` as the design doc says. A relative alias (`./nac`) would resolve inside the folder. Redirect on Cloudflare Pages itself: **verify in Phase 1.** |
-| 5 | Full build time on Pages? | 3 pages build locally in about 7 s. **Verify on Pages in Phase 1** and again after the import. |
+| 4 | Does an `aliases` entry produce a working redirect? | **Yes, but at the site root.** `aliases: [Nac]` on `npcs/knick.md` emits `/nac`, not `/npcs/nac` as the design doc says. A relative alias (`./nac`) would resolve inside the folder. On Cloudflare Pages, `/nac` serves a redirect page to `/npcs/knick` (checked on the PR #1 preview). |
+| 5 | Full build time on Pages? | 3 pages build locally in about 7 s. On Pages, the build step takes 23 s for a preview and 42 s for production, including `npm ci`. Check again after the import. |
 
 ## Findings that change the plan
 
