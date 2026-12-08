@@ -1,0 +1,14 @@
+early:
+  - start: "Rules:"
+    page: lore/house-rules
+    title: House rules
+  - start: "BLACK SUN:"
+    page: lore/backstories
+    title: Backstories
+  - start: "Stanimir Kale agrees"
+    page: sessions/2022-11-06
+  - start: "A fork in the road"
+    page: sessions/early-1-a-fork-in-the-road
+    title: A fork in the road
+  - start: "OPERATION IREENA EXTRACTION"
+    page: sessions/2023-07-13

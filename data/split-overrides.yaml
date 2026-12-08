@@ -1,0 +1,24 @@
+# Hand-picked cut points for the opening of the log (Nov 2022 to Jul 2023),
+# which has no session headings. Each entry starts a page at the first block
+# whose text begins with `start`, and runs until the next cut or session heading.
+# A page listed twice is resumed, not duplicated. Review in the split report.
+early:
+  - start: "Rules:"
+    page: lore/house-rules
+    title: House rules
+  - start: "BLACK SUN:"
+    page: lore/backstories
+    title: Backstories
+  - start: "Stanimir Kale agrees"   # the party travels together from here
+    page: sessions/2022-11-06
+  - start: "A fork in the road"
+    page: sessions/early-1-a-fork-in-the-road
+    title: A fork in the road
+  - start: "The Orphanage"
+    page: sessions/early-2-the-orphanage
+    title: The Orphanage
+  - start: "SIDE QUEST: BONES OF ST MARKOVIA"
+    page: sessions/early-3-bones-of-st-markovia
+    title: "Side quest: Bones of St. Markovia"
+  - start: "OPERATION IREENA EXTRACTION"   # heading for the 7.13.23 session
+    page: sessions/2023-07-13
