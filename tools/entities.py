@@ -125,18 +125,56 @@ def new_id(name: str, taken: set[str]) -> str:
     return out
 
 
+APOSTROPHES = "'’‘"
+
+
+CONNECTORS = {"of", "the", "and", "in", "on", "at", "de", "von", "van", "a"}
+
+
+def _any_case(name: str) -> bool:
+    """Proper names of several capitalized words ("Seer Pool", "Pond of Light") match in any case.
+
+    Single words and phrases led by or containing an ordinary lowercase word ("the Hold",
+    "jet pack") stay case-sensitive, so they don't catch ordinary text ("breaks the hold").
+    """
+    words = name.split()
+    if len(words) < 2 or not words[0][:1].isupper():
+        return False
+    return all(w[:1].isupper() or w.casefold() in CONNECTORS for w in words)
+
+
+def _norm(name: str) -> str:
+    return re.sub(f"[{APOSTROPHES}]", "'", name)
+
+
+def _pattern(name: str) -> str:
+    parts = [f"[{APOSTROPHES}]" if ch in APOSTROPHES else re.escape(ch) for ch in name]
+    body = "".join(parts)
+    return f"(?i:{body})" if _any_case(name) else body
+
+
 class Matcher:
-    """Finds whole-word, case-sensitive mentions of entity names and aliases, longest first."""
+    """Finds whole-word mentions of entity names and aliases, longest first.
+
+    Straight and curly apostrophes are interchangeable (the log uses curly ones).
+    Multi-word capitalized names match in any case; everything else is case-sensitive.
+    """
 
     def __init__(self, entities: list[Entity]):
-        self.by_name: dict[str, Entity] = {}
+        self.exact: dict[str, Entity] = {}  # apostrophe-normalized names
+        self.folded: dict[str, Entity] = {}  # any-case names, case-folded
+        names: dict[str, str] = {}
         for e in entities:
             for n in e.names:
-                self.by_name.setdefault(n, e)
-        names = sorted(self.by_name, key=len, reverse=True)
-        body = "|".join(re.escape(n) for n in names) or r"(?!x)x"
+                self.exact.setdefault(_norm(n), e)
+                if _any_case(n):
+                    self.folded.setdefault(_norm(n).casefold(), e)
+                names.setdefault(_norm(n), n)
+        ordered = sorted(names.values(), key=len, reverse=True)
+        body = "|".join(_pattern(n) for n in ordered) or r"(?!x)x"
         self.regex = re.compile(rf"(?<![\w])(?:{body})(?![\w])")
 
     def find(self, text: str):
         for m in self.regex.finditer(text):
-            yield m, self.by_name[m.group(0)]
+            k = _norm(m.group(0))
+            yield m, self.exact.get(k) or self.folded[k.casefold()]

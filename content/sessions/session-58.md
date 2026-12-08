@@ -1,12 +1,15 @@
 ---
 title: "Session 58: Powerful minions on fiery steeds"
-description: "Campaign log: Session 58: Powerful minions on fiery steeds"
+description: "These are very short notes listing a fight with Rihadin, dire wolves and the Roc, and mentioning Rikki Bobbi."
 tags: [session]
 session: 58
 log_heading: Session 58- Powerful minions on fiery steeds
 ---
 
-Fuckin’ Rihadin.
+> [!summary] AI summary
+> These are very short notes listing a fight with Rihadin, dire wolves and the Roc, and mentioning Rikki Bobbi. The notes end with Belat asking Paul to walk the path of righteousness with him and Paul agreeing to go to the Amber Temple.
+
+Fuckin’ [Rihadin](/npcs/rihadin).
 
 Fights
 
@@ -18,11 +21,11 @@ RIKKI FUCKING BOBBI
 
 ROC
 
-The Karen Tree becomes The Caring Tree.
+[The Karen Tree](/locations/the-karen-tree) becomes The Caring Tree.
 
-Belat says to Paul, “Walk the path of righteousness with me, mate. And we ***will*** succeed.”
+[Belat](/pcs/belat) says to [Paul](/pcs/paul), “Walk the path of righteousness with me, mate. And we ***will*** succeed.”
 
-“If that’s what it takes to get to the Amber Temple, so be it.”
+“If that’s what it takes to get to the [Amber Temple](/locations/amber-temple), so be it.”
 
 “Let’s fuckin’ go.”
 

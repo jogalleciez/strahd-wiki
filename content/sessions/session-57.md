@@ -1,24 +1,27 @@
 ---
 title: "Session 57: Operation Mount Ghakis"
-description: "Campaign log: Session 57: Operation Mount Ghakis"
+description: "After a cold, poor night, the party reached the Silanka Pass, where Knick dispelled the flames as the gate opened for Belat, and they stayed in the guard tower for a day while Bel…"
 tags: [session]
 session: 57
 log_heading: Session 57- Operation Mount Ghakis
 ---
 
+> [!summary] AI summary
+> After a cold, poor night, the party reached the Silanka Pass, where Knick dispelled the flames as the gate opened for Belat, and they stayed in the guard tower for a day while Belat and Gunny taught Rikki Bobbi to flank on the command word Karen. Once rested, they went toward the bridge to the Amber Temple path, where Rihadin waited with a letter and warned them to turn back since Strahd's long-sought goal would be reached in three days. A fight broke out in which Rihadin turned into a raven, wights shot arrows from the arch, and the Roc attacked Belat until Knick polymorphed it into a fish and it fell into the river. Casimere vanished from the battle, and Rihadin retreated to the ethereal plane while still urging them to turn back, with the fight still going.
+
 ## Squad things
 
 ![](/assets/sessions/session-57/1952809fbc1d.webp)![](/assets/sessions/session-57/3b9a63853630.webp)![](/assets/sessions/session-57/4fccb2beefb8.webp)![](/assets/sessions/session-57/82093f3dd654.webp)
 
-It’s cold. Frosty af. Overnight is not as restful as the group would want. They take a short rest and *still* the fire goes out. Gunny and Knick never settle back down and are exhausted the next morning.
+It’s cold. Frosty af. Overnight is not as restful as the group would want. They take a short rest and *still* the fire goes out. [Gunny](/pcs/gunny) and [Knick](/pcs/knick) never settle back down and are exhausted the next morning.
 
 As they work their way up the mountain they recognize the enclosed earth where they closed off the cave they had stayed in.
 
-As the weather gets colder and colder, Belat, Gunny, Paul and Izek all take an *exhausted* breath. (Gunny’s 2nd)
+As the weather gets colder and colder, [Belat](/pcs/belat), Gunny, [Paul](/pcs/paul) and [Izek](/npcs/izek) all take an *exhausted* breath. (Gunny’s 2nd)
 
-Shenanigans ensue when they arrive at the (Silanka) Pass.
+Shenanigans ensue when they arrive at the [(Silanka) Pass](/locations/silanka-pass).
 
-Belat looks at Casimere and says,
+Belat looks at [Casimere](/npcs/casimere) and says,
 
 “Oh, don’t worry mate. The flames are on me, mate.” He walks right up to the gate.
 
@@ -32,11 +35,11 @@ Behind him, Knick casts dispel magic and as the “paladin-activated” gate goe
 
 “You’re with us now mate. We’ve already cleared the path forward.” Belat claps Casimere on the back. He brings Casimere up to speed on their previous adventures here.
 
-Knick reminds everyone of the danger of the Roc. He suggests trying to rig a trap for the giant, terrifying bird. There is not a lot of materials left in the area after their last excursion there.
+Knick reminds everyone of the danger of [the Roc](/npcs/the-roc). He suggests trying to rig a trap for the giant, terrifying bird. There is not a lot of materials left in the area after their last excursion there.
 
-The Yangos stay in the guard tower debating the best next move. Gunny being extra exhausted leads the party to decide to hole up for the day.
+The [Yangos](/factions/yangonators) stay in the guard tower debating the best next move. Gunny being extra exhausted leads the party to decide to hole up for the day.
 
-Gunny and Belat work with Gunny in the down time, teaching him to flank foes. They discuss future sessions to train Rikki evasive maneuvers as well.
+Gunny and Belat work with Gunny in the down time, teaching him to flank foes. They discuss future sessions to train [Rikki](/npcs/rikki-bobbi) evasive maneuvers as well.
 
 There is a command word “KAREN!” that triggers Rikki to flank the chosen foe.
 
@@ -46,13 +49,13 @@ As the evening wears down, Paul casts Greater Restoration to remove one level of
 
 Knick needs to stay in the tower while a special potion he is brewing finishes up. (Potion of Invulnerability)
 
-A few of the others, Belat in the lead, head out to investigate the bridge across to the path toward the Amber Temple. Casimere points out the fork in the path and which direction his visions tell him is the correct one. There is also no indication of the Roc in the vicinity.
+A few of the others, Belat in the lead, head out to investigate the bridge across to the path toward the [Amber Temple](/locations/amber-temple). Casimere points out the fork in the path and which direction his visions tell him is the correct one. There is also no indication of the Roc in the vicinity.
 
 It is eerily quiet. Belat can’t quite tell but thinks it might be magical in essence. He suggests reconvening the party before heading forward across the bridge.
 
 When they continue, our complete party of heroes reaching the bridge and heading across, they hear the crunch of an apple.
 
-Rihadin sits astride his demon-steed on the far side.
+[Rihadin](/npcs/rihadin) sits astride his demon-steed on the far side.
 
 As Rihadinopens his mouth to speak, Knick polymorphs the fire-steed into a fire-rat. It scurries in and out of its rider’s feet.
 
@@ -70,7 +73,7 @@ He is visibly annoyed as he reaches into his cloak and pulls out a letter, tossi
 
 “You’ve come to search for the Temple, yes? You seek to make the same bargain as the lord-of-the-land did.
 
-“Listen, and listen to me well. In three days time, the culmination of 4 centuries of pursuit will finally be achieved. He believes this and therefore so must I. For Strahd I have slaughtered my own people. I’ve cut down the mother holding the very last child.” Rihadin locks eyes with Gunny.
+“Listen, and listen to me well. In three days time, the culmination of 4 centuries of pursuit will finally be achieved. He believes this and therefore so must I. For [Strahd](/npcs/strahd) I have slaughtered my own people. I’ve cut down the mother holding the very last child.” Rihadin locks eyes with Gunny.
 
 “Should you endanger this celebration, I will do what I must.”
 
