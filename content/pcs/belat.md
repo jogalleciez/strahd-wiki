@@ -9,6 +9,8 @@ Belat was a clanless dragonborn barbarian, the son of the Jarl of the Vitus clan
 
 ## Details
 
+![Portrait of Belat](/assets/pcs/belat.webp)
+
 ## Appearances
 
 - [November 6, 2022](/sessions/2022-11-06)
